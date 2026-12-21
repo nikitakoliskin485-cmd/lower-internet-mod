@@ -1,0 +1,10 @@
+{
+  "layers": {
+    "humanoid_leggings": [
+      {
+        "texture": "minecraft:leather",
+        "dyeable": true
+      }
+    ]
+  }
+}
