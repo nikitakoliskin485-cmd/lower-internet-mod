@@ -13,6 +13,9 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.BundleItem;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.component.Consumable;
+import net.minecraft.world.item.ItemUseAnimation;
+import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -62,12 +65,12 @@ public final class ModItems {
     public static final Item TOMATO_SEEDS = register("tomato_seeds", TomatoSeedsItem::new, new Item.Properties());
     public static final Block TOMATO_CROP = registerCrop();
     public static final Item NEUTRALIZING_SALAD = register("neutralizing_salad", NeutralizingSaladItem::new,
-            new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
+            new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()).component(DataComponents.CONSUMABLE, Consumable.builder().consumeSeconds(1.6F).animation(ItemUseAnimation.DRINK).build()));
     public static final Item PICOLINI = register("picolini", Item::new,
             new Item.Properties().food(food(5, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item URBAN_SHORTS = register("urban_shorts", UrbanShortsItem::new, new Item.Properties().stacksTo(1).equippable(EquipmentSlot.LEGS));
     public static final Item SUSPICIOUS_BOTTLE = register("suspicious_bottle", SuspiciousBottleItem::new,
-            new Item.Properties().stacksTo(16));
+            new Item.Properties().stacksTo(16).component(DataComponents.CONSUMABLE, Consumable.builder().consumeSeconds(1.6F).animation(ItemUseAnimation.DRINK).build()));
     public static final Item PROPHET_GUITAR = register("prophet_guitar", ProphetGuitarItem::new,
             new Item.Properties().stacksTo(1));
     public static final Item DON_GLASSES = register("don_glasses", DonGlassesItem::new, new Item.Properties().stacksTo(1).equippable(EquipmentSlot.HEAD));
