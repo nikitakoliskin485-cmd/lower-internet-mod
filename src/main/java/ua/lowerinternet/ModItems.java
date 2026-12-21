@@ -37,9 +37,9 @@ public final class ModItems {
             new Item.Properties().food(food(3, 0.3f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item TOMATO_SEEDS = register("tomato_seeds", Item::new, new Item.Properties());
     public static final Item NEUTRALIZING_SALAD = register("neutralizing_salad", Item::new,
-            new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood()));
+            new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item PICOLINI = register("picolini", Item::new,
-            new Item.Properties().food(food(5, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood()));
+            new Item.Properties().food(food(5, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item URBAN_SHORTS = register("urban_shorts", Item::new, new Item.Properties().stacksTo(1));
     public static final Item SUSPICIOUS_BOTTLE = register("suspicious_bottle", Item::new,
             new Item.Properties().stacksTo(16));
