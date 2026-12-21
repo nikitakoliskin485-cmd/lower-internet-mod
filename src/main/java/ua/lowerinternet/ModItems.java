@@ -10,6 +10,11 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import ua.lowerinternet.item.NeutralizingSaladItem;
+import ua.lowerinternet.item.SuspiciousBottleItem;
+import ua.lowerinternet.item.DonGlassesItem;
+import ua.lowerinternet.item.BlueWigItem;
+import ua.lowerinternet.item.ProphetGuitarItem;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 
@@ -36,17 +41,17 @@ public final class ModItems {
     public static final Item TOMATO = register("tomato", Item::new,
             new Item.Properties().food(food(3, 0.3f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item TOMATO_SEEDS = register("tomato_seeds", Item::new, new Item.Properties());
-    public static final Item NEUTRALIZING_SALAD = register("neutralizing_salad", Item::new,
+    public static final Item NEUTRALIZING_SALAD = register("neutralizing_salad", NeutralizingSaladItem::new,
             new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item PICOLINI = register("picolini", Item::new,
             new Item.Properties().food(food(5, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item URBAN_SHORTS = register("urban_shorts", Item::new, new Item.Properties().stacksTo(1));
-    public static final Item SUSPICIOUS_BOTTLE = register("suspicious_bottle", Item::new,
+    public static final Item SUSPICIOUS_BOTTLE = register("suspicious_bottle", SuspiciousBottleItem::new,
             new Item.Properties().stacksTo(16));
-    public static final Item PROPHET_GUITAR = register("prophet_guitar", Item::new,
+    public static final Item PROPHET_GUITAR = register("prophet_guitar", ProphetGuitarItem::new,
             new Item.Properties().stacksTo(1));
-    public static final Item DON_GLASSES = register("don_glasses", Item::new, new Item.Properties().stacksTo(1));
-    public static final Item BLUE_WIG = register("blue_wig", Item::new, new Item.Properties().stacksTo(1));
+    public static final Item DON_GLASSES = register("don_glasses", DonGlassesItem::new, new Item.Properties().stacksTo(1));
+    public static final Item BLUE_WIG = register("blue_wig", BlueWigItem::new, new Item.Properties().stacksTo(1));
     public static final Item HOLSTER_BAG = register("holster_bag", Item::new, new Item.Properties().stacksTo(1));
 
     public static void initialize() {
