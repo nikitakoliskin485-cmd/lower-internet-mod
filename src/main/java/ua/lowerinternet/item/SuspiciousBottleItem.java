@@ -22,8 +22,8 @@ public final class SuspiciousBottleItem extends Item {
         switch (player.getRandom().nextInt(4)) {
             case 0 -> player.addEffect(new MobEffectInstance(MobEffects.POISON, 20 * 12, 0));
             case 1 -> player.addEffect(new MobEffectInstance(MobEffects.WEAKNESS, 20 * 35, 0));
-            case 2 -> player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SLOWDOWN, 20 * 25, 1));
-            default -> player.addEffect(new MobEffectInstance(MobEffects.CONFUSION, 20 * 18, 0));
+            case 2 -> player.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 20 * 25, 1));
+            default -> player.addEffect(new MobEffectInstance(MobEffects.NAUSEA, 20 * 18, 0));
         }
 
         if (!player.getAbilities().instabuild) {
