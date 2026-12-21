@@ -4,7 +4,9 @@
   "version": "${version}",
   "name": "Lower Internet",
   "description": "Персонажі та меми нижнього інтернету у Minecraft.",
-  "authors": ["nikitakoliskin485-cmd"],
+  "authors": [
+    "nikitakoliskin485-cmd"
+  ],
   "contact": {
     "sources": "https://github.com/nikitakoliskin485-cmd/lower-internet-mod"
   },
@@ -13,6 +15,9 @@
   "entrypoints": {
     "main": [
       "ua.lowerinternet.LowerInternetMod"
+    ],
+    "client": [
+      "ua.lowerinternet.client.LowerInternetClient"
     ]
   },
   "depends": {
