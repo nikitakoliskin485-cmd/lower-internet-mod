@@ -1,0 +1,77 @@
+package ua.lowerinternet;
+
+import java.util.function.Function;
+
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.minecraft.core.Registry;
+import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.food.FoodProperties;
+import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
+
+public final class ModItems {
+    private ModItems() {}
+
+    private static Item register(String name, Function<Item.Properties, Item> factory, Item.Properties properties) {
+        ResourceKey<Item> key = ResourceKey.create(
+                Registries.ITEM,
+                Identifier.fromNamespaceAndPath(LowerInternetMod.MOD_ID, name)
+        );
+        Item item = factory.apply(properties.setId(key));
+        return Registry.register(BuiltInRegistries.ITEM, key, item);
+    }
+
+    private static FoodProperties food(int nutrition, float saturation) {
+        return new FoodProperties.Builder()
+                .nutrition(nutrition)
+                .saturationModifier(saturation)
+                .build();
+    }
+
+    public static final Item PINK_GLASSES = register("pink_glasses", Item::new, new Item.Properties().stacksTo(1));
+    public static final Item TOMATO = register("tomato", Item::new,
+            new Item.Properties().food(food(3, 0.3f), net.minecraft.world.item.component.Consumables.defaultFood()));
+    public static final Item TOMATO_SEEDS = register("tomato_seeds", Item::new, new Item.Properties());
+    public static final Item NEUTRALIZING_SALAD = register("neutralizing_salad", Item::new,
+            new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood()));
+    public static final Item PICOLINI = register("picolini", Item::new,
+            new Item.Properties().food(food(5, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood()));
+    public static final Item URBAN_SHORTS = register("urban_shorts", Item::new, new Item.Properties().stacksTo(1));
+    public static final Item SUSPICIOUS_BOTTLE = register("suspicious_bottle", Item::new,
+            new Item.Properties().stacksTo(16));
+    public static final Item PROPHET_GUITAR = register("prophet_guitar", Item::new,
+            new Item.Properties().stacksTo(1));
+    public static final Item DON_GLASSES = register("don_glasses", Item::new, new Item.Properties().stacksTo(1));
+    public static final Item BLUE_WIG = register("blue_wig", Item::new, new Item.Properties().stacksTo(1));
+    public static final Item HOLSTER_BAG = register("holster_bag", Item::new, new Item.Properties().stacksTo(1));
+
+    public static void initialize() {
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(entries -> {
+            entries.accept(TOMATO);
+            entries.accept(TOMATO_SEEDS);
+            entries.accept(SUSPICIOUS_BOTTLE);
+        });
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FOOD_AND_DRINKS).register(entries -> {
+            entries.accept(NEUTRALIZING_SALAD);
+            entries.accept(PICOLINI);
+        });
+
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(entries -> {
+            entries.accept(PINK_GLASSES);
+            entries.accept(URBAN_SHORTS);
+            entries.accept(PROPHET_GUITAR);
+            entries.accept(DON_GLASSES);
+            entries.accept(BLUE_WIG);
+            entries.accept(HOLSTER_BAG);
+        });
+    }
+
+    public static ItemStack stack(Item item) {
+        return new ItemStack(item);
+    }
+}
