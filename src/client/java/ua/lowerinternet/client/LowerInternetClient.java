@@ -20,7 +20,7 @@ public final class LowerInternetClient implements ClientModInitializer {
 
                     if (minecraft.player.getItemBySlot(net.minecraft.world.entity.EquipmentSlot.HEAD)
                             .is(ModItems.PINK_GLASSES)) {
-                        graphics.fill(0, 0, graphics.guiWidth(), graphics.guiHeight(), 0x55FF55CC);
+                        graphics.fill(0, 0, graphics.guiWidth(), graphics.guiHeight(), 0x99FF35D0);
                     }
                 }
         );
