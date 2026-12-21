@@ -19,8 +19,11 @@ public final class BlueWigItem extends Item {
             return InteractionResult.PASS;
         }
 
-        player.addEffect(new MobEffectInstance(MobEffects.MOVEMENT_SPEED, 20 * 60 * 5, 0));
-        player.addEffect(new MobEffectInstance(MobEffects.JUMP, 20 * 60 * 5, 0));
+        player.addEffect(new MobEffectInstance(MobEffects.SPEED, 20 * 60 * 5, 0));
+        player.addEffect(new MobEffectInstance(MobEffects.JUMP_BOOST, 20 * 60 * 5, 0));
+        if (!player.getAbilities().instabuild) {
+            player.getItemInHand(hand).shrink(1);
+        }
         return InteractionResult.SUCCESS;
     }
 }
