@@ -10,6 +10,7 @@ import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
+import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.BundleItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.level.block.Block;
@@ -55,7 +56,7 @@ public final class ModItems {
                 .build();
     }
 
-    public static final Item PINK_GLASSES = register("pink_glasses", PinkGlassesItem::new, new Item.Properties().stacksTo(1));
+    public static final Item PINK_GLASSES = register("pink_glasses", PinkGlassesItem::new, new Item.Properties().stacksTo(1).equippable(EquipmentSlot.HEAD));
     public static final Item TOMATO = register("tomato", Item::new,
             new Item.Properties().food(food(3, 0.3f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item TOMATO_SEEDS = register("tomato_seeds", TomatoSeedsItem::new, new Item.Properties());
