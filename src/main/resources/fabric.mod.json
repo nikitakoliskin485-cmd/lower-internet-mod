@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "lower_internet",
+  "version": "${version}",
+  "name": "Lower Internet",
+  "description": "Персонажі та меми нижнього інтернету у Minecraft.",
+  "authors": ["nikitakoliskin485-cmd"],
+  "contact": {
+    "sources": "https://github.com/nikitakoliskin485-cmd/lower-internet-mod"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "ua.lowerinternet.LowerInternetMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
