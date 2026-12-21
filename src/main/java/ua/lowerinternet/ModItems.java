@@ -14,6 +14,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.BundleItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.component.Consumable;
+import net.minecraft.world.item.component.BundleContents;
 import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.level.block.Block;
@@ -75,7 +76,7 @@ public final class ModItems {
             new Item.Properties().stacksTo(1));
     public static final Item DON_GLASSES = register("don_glasses", DonGlassesItem::new, new Item.Properties().stacksTo(1).equippable(EquipmentSlot.HEAD));
     public static final Item BLUE_WIG = register("blue_wig", BlueWigItem::new, new Item.Properties().stacksTo(1).equippable(EquipmentSlot.HEAD));
-    public static final Item HOLSTER_BAG = register("holster_bag", BundleItem::new, new Item.Properties().stacksTo(1));
+    public static final Item HOLSTER_BAG = register("holster_bag", BundleItem::new, new Item.Properties().stacksTo(1).component(DataComponents.BUNDLE_CONTENTS, BundleContents.EMPTY));
 
     public static void initialize() {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(entries -> {
