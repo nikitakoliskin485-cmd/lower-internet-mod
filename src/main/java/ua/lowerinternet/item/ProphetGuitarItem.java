@@ -5,6 +5,7 @@ import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
 public final class ProphetGuitarItem extends Item {
@@ -18,7 +19,8 @@ public final class ProphetGuitarItem extends Item {
             return InteractionResult.PASS;
         }
 
-        if (player.getCooldowns().isOnCooldown(this)) {
+        ItemStack stack = player.getItemInHand(hand);
+        if (player.getCooldowns().isOnCooldown(stack)) {
             return InteractionResult.FAIL;
         }
 
@@ -35,7 +37,7 @@ public final class ProphetGuitarItem extends Item {
             }
         }
 
-        player.getCooldowns().addCooldown(this, 100);
+        player.getCooldowns().addCooldown(stack, 100);
         return InteractionResult.SUCCESS;
     }
 }
