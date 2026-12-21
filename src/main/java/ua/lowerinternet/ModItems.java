@@ -15,6 +15,10 @@ import net.minecraft.world.item.BundleItem;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.BundleContents;
+import net.minecraft.world.item.component.DyedItemColor;
+import net.minecraft.world.item.equipment.Equippable;
+import net.minecraft.world.item.equipment.EquipmentAsset;
+import net.minecraft.world.item.equipment.EquipmentAssets;
 import net.minecraft.world.item.ItemUseAnimation;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.world.level.block.Block;
@@ -60,6 +64,11 @@ public final class ModItems {
                 .build();
     }
 
+    private static final ResourceKey<EquipmentAsset> URBAN_SHORTS_ASSET = ResourceKey.create(
+            EquipmentAssets.ROOT_ID,
+            Identifier.fromNamespaceAndPath(LowerInternetMod.MOD_ID, "urban_shorts")
+    );
+
     public static final Item PINK_GLASSES = register("pink_glasses", PinkGlassesItem::new, new Item.Properties().stacksTo(1).equippable(EquipmentSlot.HEAD));
     public static final Item TOMATO = register("tomato", Item::new,
             new Item.Properties().food(food(3, 0.3f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
@@ -69,7 +78,7 @@ public final class ModItems {
             new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()).component(DataComponents.CONSUMABLE, Consumable.builder().consumeSeconds(1.6F).animation(ItemUseAnimation.DRINK).build()));
     public static final Item PICOLINI = register("picolini", Item::new,
             new Item.Properties().food(food(5, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
-    public static final Item URBAN_SHORTS = register("urban_shorts", UrbanShortsItem::new, new Item.Properties().stacksTo(1).equippable(EquipmentSlot.LEGS));
+    public static final Item URBAN_SHORTS = register("urban_shorts", UrbanShortsItem::new, new Item.Properties().stacksTo(1).component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.LEGS).setAsset(URBAN_SHORTS_ASSET).build()).component(DataComponents.DYED_COLOR, new DyedItemColor(0x8B5A2B)));
     public static final Item SUSPICIOUS_BOTTLE = register("suspicious_bottle", SuspiciousBottleItem::new,
             new Item.Properties().stacksTo(16).component(DataComponents.CONSUMABLE, Consumable.builder().consumeSeconds(1.6F).animation(ItemUseAnimation.DRINK).build()));
     public static final Item PROPHET_GUITAR = register("prophet_guitar", ProphetGuitarItem::new,
