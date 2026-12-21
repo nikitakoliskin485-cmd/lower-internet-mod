@@ -10,6 +10,7 @@ public final class LowerInternetMod implements ModInitializer {
 
     @Override
     public void onInitialize() {
-        LOGGER.info("Нижній інтернет завантажується...");
+        ModItems.initialize();
+        LOGGER.info("Нижній інтернет завантажено! Предмети зареєстровано.");
     }
 }
