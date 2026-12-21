@@ -19,8 +19,15 @@ public final class DonGlassesItem extends Item {
             return InteractionResult.PASS;
         }
 
-        // 12 hours of in-game night vision; using the glasses again refreshes it.
-        player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 20 * 60 * 60 * 12, 0, false, false, true));
+        // Effectively permanent night vision; using the glasses refreshes it.
+        player.addEffect(new MobEffectInstance(
+                MobEffects.NIGHT_VISION,
+                Integer.MAX_VALUE,
+                0,
+                false,
+                false,
+                true
+        ));
         return InteractionResult.SUCCESS;
     }
 }
