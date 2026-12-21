@@ -1,6 +1,6 @@
 {
   "parent": "minecraft:block/crop",
   "textures": {
-    "crop": "lower_internet:item/tomato"
+    "crop": "minecraft:block/sweet_berry_bush_stage3"
   }
 }
