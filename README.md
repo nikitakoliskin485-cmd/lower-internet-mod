@@ -17,7 +17,7 @@
 gradle build
 ```
 
-Готовий JAR з'явиться в `build/libs/`. GitHub Actions також автоматично збирає мод після кожного push.
+Готовий JAR з'явиться в `build/libs/`. GitHub Actions автоматично збирає мод після кожного push і завантажує JAR як артефакт збірки. Остання перевірка пройшла успішно: [GitHub Actions](https://github.com/nikitakoliskin485-cmd/lower-internet-mod/actions).
 
 ## Предмети
 
