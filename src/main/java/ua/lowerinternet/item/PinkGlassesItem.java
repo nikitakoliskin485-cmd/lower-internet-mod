@@ -2,15 +2,13 @@ package ua.lowerinternet.item;
 
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
 
-/** Wearable glasses that grant night vision while being put on. */
+/** Wearable glasses that enable a pink local visual filter on the client. */
 public final class PinkGlassesItem extends Item {
     public PinkGlassesItem(Properties properties) {
         super(properties);
@@ -27,7 +25,7 @@ public final class PinkGlassesItem extends Item {
         ItemStack glasses = held.copy();
         glasses.setCount(1);
 
-        // Put the glasses on and return the previous helmet to the player's hand.
+        // Equip the glasses and safely return the previous head item to the hand.
         player.setItemSlot(EquipmentSlot.HEAD, glasses);
         if (!oldHelmet.isEmpty()) {
             player.setItemInHand(hand, oldHelmet);
@@ -35,7 +33,6 @@ public final class PinkGlassesItem extends Item {
             held.shrink(1);
         }
 
-        player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, 20 * 60 * 5, 0));
         return InteractionResult.SUCCESS;
     }
 }
