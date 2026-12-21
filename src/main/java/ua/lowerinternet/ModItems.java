@@ -11,7 +11,13 @@ import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.BundleItem;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.state.BlockBehaviour;
 import ua.lowerinternet.item.NeutralizingSaladItem;
+import ua.lowerinternet.item.TomatoCropBlock;
+import ua.lowerinternet.item.TomatoSeedsItem;
 import ua.lowerinternet.item.SuspiciousBottleItem;
 import ua.lowerinternet.item.DonGlassesItem;
 import ua.lowerinternet.item.BlueWigItem;
@@ -33,6 +39,15 @@ public final class ModItems {
         return Registry.register(BuiltInRegistries.ITEM, key, item);
     }
 
+    private static Block registerCrop() {
+        ResourceKey<Block> key = ResourceKey.create(
+                Registries.BLOCK,
+                Identifier.fromNamespaceAndPath(LowerInternetMod.MOD_ID, "tomato_crop")
+        );
+        Block block = new TomatoCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHEAT).setId(key));
+        return Registry.register(BuiltInRegistries.BLOCK, key, block);
+    }
+
     private static FoodProperties food(int nutrition, float saturation) {
         return new FoodProperties.Builder()
                 .nutrition(nutrition)
@@ -43,7 +58,8 @@ public final class ModItems {
     public static final Item PINK_GLASSES = register("pink_glasses", PinkGlassesItem::new, new Item.Properties().stacksTo(1));
     public static final Item TOMATO = register("tomato", Item::new,
             new Item.Properties().food(food(3, 0.3f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
-    public static final Item TOMATO_SEEDS = register("tomato_seeds", Item::new, new Item.Properties());
+    public static final Item TOMATO_SEEDS = register("tomato_seeds", TomatoSeedsItem::new, new Item.Properties());
+    public static final Block TOMATO_CROP = registerCrop();
     public static final Item NEUTRALIZING_SALAD = register("neutralizing_salad", NeutralizingSaladItem::new,
             new Item.Properties().food(food(6, 0.6f), net.minecraft.world.item.component.Consumables.defaultFood().build()));
     public static final Item PICOLINI = register("picolini", Item::new,
