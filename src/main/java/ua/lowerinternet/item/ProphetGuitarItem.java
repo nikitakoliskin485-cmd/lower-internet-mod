@@ -29,13 +29,13 @@ public final class ProphetGuitarItem extends Item {
         }
 
         // Play a short guitar note for everyone nearby.
-        level.playSound(null, player.blockPosition(), SoundEvents.NOTE_BLOCK_GUITAR,
-                SoundSource.PLAYERS, 1.0F, 0.85F + level.random.nextFloat() * 0.3F);
+        level.playSound(null, player.blockPosition(), SoundEvents.NOTE_BLOCK_GUITAR.value(),
+                SoundSource.PLAYERS, 1.0F, 0.85F + player.getRandom().nextFloat() * 0.3F);
 
         // Emit a small burst of colorful note particles around the player.
         if (level instanceof ServerLevel serverLevel) {
             for (int i = 0; i < 8; i++) {
-                double hue = level.random.nextDouble();
+                double hue = player.getRandom().nextDouble();
                 double angle = (Math.PI * 2.0 * i) / 8.0;
                 double x = player.getX() + Math.cos(angle) * 0.8;
                 double z = player.getZ() + Math.sin(angle) * 0.8;
