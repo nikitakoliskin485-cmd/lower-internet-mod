@@ -2,8 +2,6 @@ package ua.lowerinternet.item;
 
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.effect.MobEffectInstance;
-import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
@@ -26,7 +24,6 @@ public final class DonGlassesItem extends Item {
         if (!previous.isEmpty()) player.setItemInHand(hand, previous);
         else if (!player.getAbilities().instabuild) held.shrink(1);
 
-        player.addEffect(new MobEffectInstance(MobEffects.NIGHT_VISION, Integer.MAX_VALUE, 0, false, false, true));
         return InteractionResult.SUCCESS;
     }
 }

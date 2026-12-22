@@ -1,6 +1,7 @@
 package ua.lowerinternet;
 
 import net.fabricmc.api.ModInitializer;
+import ua.lowerinternet.item.EquipmentEffects;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -11,6 +12,7 @@ public final class LowerInternetMod implements ModInitializer {
     @Override
     public void onInitialize() {
         ModItems.initialize();
+        EquipmentEffects.initialize();
         LOGGER.info("Нижній інтернет завантажено! Предмети зареєстровано.");
     }
 }
