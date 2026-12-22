@@ -40,7 +40,7 @@ public final class ProphetGuitarItem extends Item {
                 double x = player.getX() + Math.cos(angle) * 0.8;
                 double z = player.getZ() + Math.sin(angle) * 0.8;
                 serverLevel.sendParticles(ParticleTypes.NOTE,
-                        x, player.getY() + 1.0 + level.random.nextDouble() * 0.7, z,
+                        x, player.getY() + 1.0 + player.getRandom().nextDouble() * 0.7, z,
                         0, hue, 0.0, 0.0, 1.0);
             }
         }
