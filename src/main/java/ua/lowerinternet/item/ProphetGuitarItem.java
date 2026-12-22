@@ -45,17 +45,30 @@ public final class ProphetGuitarItem extends Item {
             }
         }
 
-        var area = player.getBoundingBox().inflate(5.0, 2.0, 5.0);
+        // Hit every living entity within a four-block radius around the player,
+        // regardless of which direction the player is facing.
+        var area = player.getBoundingBox().inflate(4.0);
         for (LivingEntity target : level.getEntitiesOfClass(LivingEntity.class, area)) {
-            if (target == player || !player.hasLineOfSight(target)) {
+            if (target == player || target.isSpectator()) {
                 continue;
             }
 
-            var direction = target.position().subtract(player.position()).normalize();
-            if (direction.dot(player.getLookAngle()) > 0.35) {
-                target.hurt(level.damageSources().playerAttack(player), 7.0F);
-                target.knockback(1.1, -direction.x, -direction.z);
+            if (target.distanceToSqr(player) > 16.0) {
+                continue;
             }
+
+            var direction = target.position().subtract(player.position());
+            double horizontalLength = Math.sqrt(direction.x * direction.x + direction.z * direction.z);
+            if (horizontalLength < 1.0E-4) {
+                direction = player.getLookAngle();
+                horizontalLength = Math.sqrt(direction.x * direction.x + direction.z * direction.z);
+            }
+            if (horizontalLength < 1.0E-4) {
+                continue;
+            }
+
+            target.hurt(level.damageSources().playerAttack(player), 7.0F);
+            target.knockback(1.1, -direction.x / horizontalLength, -direction.z / horizontalLength);
         }
 
         player.getCooldowns().addCooldown(stack, 100);
