@@ -45,10 +45,8 @@ public final class ProphetSanboyEntity extends AbstractVillager {
 
     @Override
     protected SoundEvent getHurtSound(DamageSource source) {
-        // Pick one of the two reaction clips whenever Sanboy takes damage.
-        return this.getRandom().nextBoolean()
-                ? ProphetSanboySounds.HURT_ONE
-                : ProphetSanboySounds.HURT_TWO;
+        // The sounds.json entry randomly chooses one of the supplied reactions.
+        return ProphetSanboySounds.HURT;
     }
 
     @Override
