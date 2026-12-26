@@ -44,7 +44,7 @@ public final class ProphetSanboySpawner {
                 );
 
                 if (!level.isVillage(surface)
-                        || !level.getBlockState(surface.below()).isSolidRender(level, surface.below())
+                        || !level.getBlockState(surface.below()).isSolidRender()
                         || !level.getBlockState(surface).isAir()
                         || !level.getBlockState(surface.above()).isAir()
                         || !level.getBlockState(surface.above(2)).isAir()) {
@@ -52,8 +52,10 @@ public final class ProphetSanboySpawner {
                 }
 
                 ProphetSanboyEntity sanboy = new ProphetSanboyEntity(ModEntityTypes.PROPHET_SANBOY, level);
-                sanboy.moveTo(surface.getX() + 0.5D, surface.getY(), surface.getZ() + 0.5D,
-                        player.getYRot(), 0.0F);
+                sanboy.setPos(surface.getX() + 0.5D, surface.getY(), surface.getZ() + 0.5D);
+                sanboy.setYRot(player.getYRot());
+                sanboy.setYHeadRot(player.getYRot());
+                sanboy.setXRot(0.0F);
 
                 if (level.noCollision(sanboy) && level.addFreshEntity(sanboy)) {
                     LowerInternetMod.LOGGER.info("Spawned Prophet Sanboy in village at {}", surface);
