@@ -72,7 +72,6 @@ public final class ModItems {
 
     private static final ResourceKey<EquipmentAsset> PINK_GLASSES_ASSET = equipmentAsset("pink_glasses");
     private static final ResourceKey<EquipmentAsset> DON_GLASSES_ASSET = equipmentAsset("don_glasses");
-    private static final ResourceKey<EquipmentAsset> BLUE_WIG_ASSET = equipmentAsset("blue_wig");
     private static final ResourceKey<EquipmentAsset> URBAN_SHORTS_ASSET = equipmentAsset("urban_shorts");
 
     public static final Item PINK_GLASSES = register("pink_glasses", PinkGlassesItem::new, new Item.Properties().stacksTo(1).component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD).setAsset(PINK_GLASSES_ASSET).build()));
@@ -90,7 +89,7 @@ public final class ModItems {
     public static final Item PROPHET_GUITAR = register("prophet_guitar", ProphetGuitarItem::new,
             new Item.Properties().stacksTo(1));
     public static final Item DON_GLASSES = register("don_glasses", DonGlassesItem::new, new Item.Properties().stacksTo(1).component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD).setAsset(DON_GLASSES_ASSET).build()));
-    public static final Item BLUE_WIG = register("blue_wig", BlueWigItem::new, new Item.Properties().stacksTo(1).component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD).setAsset(BLUE_WIG_ASSET).build()));
+    public static final Item BLUE_WIG = register("blue_wig", BlueWigItem::new, new Item.Properties().stacksTo(1).component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD).build()));
     public static final Item HOLSTER_BAG = register("holster_bag", BundleItem::new, new Item.Properties().stacksTo(1).component(DataComponents.BUNDLE_CONTENTS, BundleContents.EMPTY));
 
     public static void initialize() {
