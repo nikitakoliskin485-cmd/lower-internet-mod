@@ -11,7 +11,8 @@ import net.minecraft.util.Mth;
 import ua.lowerinternet.client.state.ProphetSanboyRenderState;
 
 public final class ProphetSanboyModel extends EntityModel<ProphetSanboyRenderState> {
-    private static final float HEIGHT_SCALE = 1.19F;
+    private static final float HEIGHT_SCALE = 1.13F;
+    private static final float MODEL_GROUND_Y = 24.0F;
 
     private final ModelPart head;
     private final ModelPart rightArm;
@@ -63,8 +64,15 @@ public final class ProphetSanboyModel extends EntityModel<ProphetSanboyRenderSta
         return parent.addOrReplaceChild(
                 name,
                 cube,
-                PartPose.offset(pivotX, pivotY * HEIGHT_SCALE, pivotZ)
+                PartPose.offset(pivotX, scaleYFromGround(pivotY), pivotZ)
         );
+    }
+
+    private static float scaleYFromGround(float y) {
+        // Model coordinates use Y=24 as the floor. Scale around the feet,
+        // not around the head/root origin, so every body part remains attached
+        // and the legs still end exactly at the ground plane.
+        return MODEL_GROUND_Y + (y - MODEL_GROUND_Y) * HEIGHT_SCALE;
     }
 
     @Override
