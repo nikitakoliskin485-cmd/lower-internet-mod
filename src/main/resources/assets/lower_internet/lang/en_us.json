@@ -11,5 +11,6 @@
   "item.lower_internet.blue_wig": "Blue Wig",
   "item.lower_internet.holster_bag": "Holster Bag",
   "entity.lower_internet.prophet_sanboy": "Prophet Sanboy",
-  "item.lower_internet.prophet_sanboy_spawn_egg": "Prophet Sanboy Spawn Egg"
+  "item.lower_internet.prophet_sanboy_spawn_egg": "Prophet Sanboy Spawn Egg",
+  "subtitles.lower_internet.entity.prophet_sanboy.ambient": "Prophet Sanboy makes an ambient sound"
 }

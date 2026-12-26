@@ -16,6 +16,8 @@ import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.sounds.SoundEvent;
+import ua.lowerinternet.sound.ProphetSanboySounds;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -38,6 +40,19 @@ public final class ProphetSanboyEntity extends AbstractVillager {
                 .add(Attributes.MOVEMENT_SPEED, 0.20D)
                 .add(Attributes.FOLLOW_RANGE, 32.0D)
                 .add(Attributes.KNOCKBACK_RESISTANCE, 1.0D);
+    }
+
+    @Override
+    protected SoundEvent getAmbientSound() {
+        // Ambient voice lines are played by the normal mob ambient scheduler.
+        // Stay quiet while the trading screen is open.
+        return this.isTrading() ? null : ProphetSanboySounds.AMBIENT;
+    }
+
+    @Override
+    public int getAmbientSoundInterval() {
+        // 260-479 ticks between ambient checks, plus vanilla's randomized delay.
+        return 260 + this.getRandom().nextInt(220);
     }
 
     @Override

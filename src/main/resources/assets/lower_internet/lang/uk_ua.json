@@ -11,5 +11,6 @@
   "item.lower_internet.blue_wig": "Блакитна перука",
   "item.lower_internet.holster_bag": "Сумка Кобура",
   "entity.lower_internet.prophet_sanboy": "Пророк Санбой",
-  "item.lower_internet.prophet_sanboy_spawn_egg": "Яйце спавну Пророка Санбоя"
+  "item.lower_internet.prophet_sanboy_spawn_egg": "Яйце спавну Пророка Санбоя",
+  "subtitles.lower_internet.entity.prophet_sanboy.ambient": "Пророк Санбой вигукує"
 }

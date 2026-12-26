@@ -13,6 +13,11 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+      - name: Prepare Sanboy ambient sounds
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg
+          bash scripts/prepare_sanboy_sounds.sh
       - name: Set up Java 25
         uses: actions/setup-java@v4
         with:

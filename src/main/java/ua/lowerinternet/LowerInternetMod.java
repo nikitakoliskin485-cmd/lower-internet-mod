@@ -5,6 +5,7 @@ import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 import ua.lowerinternet.entity.ModEntityTypes;
 import ua.lowerinternet.entity.ProphetSanboySpawner;
+import ua.lowerinternet.sound.ProphetSanboySounds;
 import ua.lowerinternet.item.EquipmentEffects;
 
 public final class LowerInternetMod implements ModInitializer {
@@ -14,6 +15,7 @@ public final class LowerInternetMod implements ModInitializer {
     @Override
     public void onInitialize() {
         ModItems.initialize();
+        ProphetSanboySounds.initialize();
         EquipmentEffects.initialize();
         ModEntityTypes.initialize();
         ProphetSanboySpawner.initialize();

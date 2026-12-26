@@ -1,0 +1,19 @@
+{
+  "entity.prophet_sanboy.ambient": {
+    "subtitle": "subtitles.lower_internet.entity.prophet_sanboy.ambient",
+    "sounds": [
+      {
+        "name": "lower_internet:sanboy_ambient1",
+        "weight": 3
+      },
+      {
+        "name": "lower_internet:sanboy_ambient2",
+        "weight": 3
+      },
+      {
+        "name": "lower_internet:sanboy_amniam",
+        "weight": 1
+      }
+    ]
+  }
+}
