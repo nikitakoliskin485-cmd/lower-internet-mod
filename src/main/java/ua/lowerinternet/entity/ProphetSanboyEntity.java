@@ -16,6 +16,7 @@ import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.sounds.SoundEvent;
 import ua.lowerinternet.sound.ProphetSanboySounds;
 import net.minecraft.world.item.Item;
@@ -40,6 +41,19 @@ public final class ProphetSanboyEntity extends AbstractVillager {
                 .add(Attributes.MOVEMENT_SPEED, 0.20D)
                 .add(Attributes.FOLLOW_RANGE, 32.0D)
                 .add(Attributes.KNOCKBACK_RESISTANCE, 1.0D);
+    }
+
+    @Override
+    protected SoundEvent getHurtSound(DamageSource source) {
+        // Pick one of the two reaction clips whenever Sanboy takes damage.
+        return this.getRandom().nextBoolean()
+                ? ProphetSanboySounds.HURT_ONE
+                : ProphetSanboySounds.HURT_TWO;
+    }
+
+    @Override
+    protected SoundEvent getDeathSound() {
+        return ProphetSanboySounds.DEATH;
     }
 
     @Override

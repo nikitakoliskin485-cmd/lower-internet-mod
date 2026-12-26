@@ -11,6 +11,12 @@ public final class ProphetSanboySounds {
     private ProphetSanboySounds() {}
 
     public static final SoundEvent AMBIENT = register("entity.prophet_sanboy.ambient");
+    public static final SoundEvent HURT = register("entity.prophet_sanboy.hurt");
+    public static final SoundEvent DEATH = register("entity.prophet_sanboy.death");
+
+    // Two alternating/random hit reactions.
+    public static final SoundEvent HURT_ONE = HURT;
+    public static final SoundEvent HURT_TWO = HURT;
 
     private static SoundEvent register(String path) {
         Identifier id = Identifier.fromNamespaceAndPath(LowerInternetMod.MOD_ID, path);
@@ -22,6 +28,6 @@ public final class ProphetSanboySounds {
     }
 
     public static void initialize() {
-        LowerInternetMod.LOGGER.info("Registered Prophet Sanboy ambient sound.");
+        LowerInternetMod.LOGGER.info("Registered Prophet Sanboy ambient, hurt and death sounds.");
     }
 }

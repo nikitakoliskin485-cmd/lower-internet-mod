@@ -15,5 +15,24 @@
         "weight": 1
       }
     ]
+  },
+  "entity.prophet_sanboy.hurt": {
+    "subtitle": "subtitles.lower_internet.entity.prophet_sanboy.hurt",
+    "sounds": [
+      {
+        "name": "lower_internet:sanboy_hurt1",
+        "weight": 1
+      },
+      {
+        "name": "lower_internet:sanboy_hurt2",
+        "weight": 1
+      }
+    ]
+  },
+  "entity.prophet_sanboy.death": {
+    "subtitle": "subtitles.lower_internet.entity.prophet_sanboy.death",
+    "sounds": [
+      "lower_internet:sanboy_death"
+    ]
   }
 }

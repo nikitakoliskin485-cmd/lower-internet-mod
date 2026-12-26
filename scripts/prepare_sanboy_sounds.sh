@@ -4,16 +4,25 @@ set -euo pipefail
 RESOURCE_DIR="src/main/resources/assets/lower_internet/sounds"
 mkdir -p "$RESOURCE_DIR"
 
-# Minecraft's sound engine expects OGG Vorbis. Convert every supplied clip
-# to mono Vorbis so positional audio works correctly in-game.
-ffmpeg -hide_banner -loglevel error -y -i "sanboy_ambient1.ogg" \
-  -vn -ac 1 -ar 44100 -c:a libvorbis -q:a 5 "$RESOURCE_DIR/sanboy_ambient1.ogg"
+# Minecraft expects positional custom sounds in mono OGG Vorbis format.
+convert_to_mono_ogg() {
+  local source="$1"
+  local target="$2"
+  ffmpeg -hide_banner -loglevel error -y -i "$source" \
+    -vn -ac 1 -ar 44100 -c:a libvorbis -q:a 5 "$RESOURCE_DIR/$target"
+}
 
-ffmpeg -hide_banner -loglevel error -y -i "sanboy_ambient2.ogg" \
-  -vn -ac 1 -ar 44100 -c:a libvorbis -q:a 5 "$RESOURCE_DIR/sanboy_ambient2.ogg"
+# Passive ambient voice lines.
+convert_to_mono_ogg "sanboy_ambient1.ogg" "sanboy_ambient1.ogg"
+convert_to_mono_ogg "sanboy_ambient2.ogg" "sanboy_ambient2.ogg"
+convert_to_mono_ogg "amniam.mp3" "sanboy_amniam.ogg"
 
-ffmpeg -hide_banner -loglevel error -y -i "amniam.mp3" \
-  -vn -ac 1 -ar 44100 -c:a libvorbis -q:a 5 "$RESOURCE_DIR/sanboy_amniam.ogg"
+# Reactions played when Sanboy is hit.
+convert_to_mono_ogg "5bf3e466-7ab5-4656-9664-c55454fa986f.ogg" "sanboy_hurt1.ogg"
+convert_to_mono_ogg "sanboy_ambient3.ogg" "sanboy_hurt2.ogg"
 
-echo "Prepared all three Prophet Sanboy ambient clips:"
+# Dedicated death sound.
+convert_to_mono_ogg "sanboy_death.ogg" "sanboy_death.ogg"
+
+echo "Prepared Prophet Sanboy ambient, hurt and death audio:"
 ls -lh "$RESOURCE_DIR"
