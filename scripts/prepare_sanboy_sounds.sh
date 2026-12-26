@@ -25,8 +25,8 @@ convert_to_mono_ogg "sanboy_ambient3.ogg" "sanboy_hurt2.ogg"
 convert_to_mono_ogg "sanboy_ambient4.ogg" "sanboy_trade1.ogg"
 convert_to_mono_ogg "sanboy_hurt3.ogg" "sanboy_trade2.ogg"
 
-# Dedicated death sound.
-convert_to_mono_ogg "sanboy_death.ogg" "sanboy_death.ogg"
+# Sound played when Sanboy dies (new user-provided recording).
+convert_to_mono_ogg "sanboy_song1.ogg" "sanboy_death.ogg"
 
-echo "Prepared Prophet Sanboy ambient, hurt and death audio:"
+echo "Prepared Prophet Sanboy ambient, hurt, death and trade audio:"
 ls -lh "$RESOURCE_DIR"
