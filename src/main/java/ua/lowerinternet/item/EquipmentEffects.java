@@ -39,7 +39,7 @@ public final class EquipmentEffects {
 
     private static void sync(ServerPlayer player, boolean shouldBeActive, String tag,
                              Holder<MobEffect> effect) {
-        boolean managed = player.getTags().contains(tag);
+        boolean managed = player.entityTags().contains(tag);
 
         if (shouldBeActive) {
             if (!managed) {
