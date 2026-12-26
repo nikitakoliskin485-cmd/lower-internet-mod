@@ -16,6 +16,8 @@ import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
 import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
 import net.minecraft.world.entity.npc.villager.AbstractVillager;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.inventory.MerchantMenu;
+import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.sounds.SoundEvent;
 import ua.lowerinternet.sound.ProphetSanboySounds;
@@ -30,6 +32,7 @@ import ua.lowerinternet.ModItems;
 
 /** Passive, persistent village merchant with a generous health pool. */
 public final class ProphetSanboyEntity extends AbstractVillager {
+    private boolean lastTradeUnavailable;
     public ProphetSanboyEntity(EntityType<? extends ProphetSanboyEntity> type, Level level) {
         super(type, level);
         this.setPersistenceRequired();
@@ -41,6 +44,26 @@ public final class ProphetSanboyEntity extends AbstractVillager {
                 .add(Attributes.MOVEMENT_SPEED, 0.20D)
                 .add(Attributes.FOLLOW_RANGE, 32.0D)
                 .add(Attributes.KNOCKBACK_RESISTANCE, 1.0D);
+    }
+
+    @Override
+    public void tick() {
+        super.tick();
+        if (this.level().isClientSide()) return;
+
+        Player trader = this.getTradingPlayer();
+        if (trader == null || !(trader.containerMenu instanceof MerchantMenu menu)) {
+            this.lastTradeUnavailable = false;
+            return;
+        }
+
+        // An empty result slot means the selected offer cannot currently be completed.
+        boolean unavailable = !menu.getSlot(2).hasItem();
+        if (unavailable && !this.lastTradeUnavailable) {
+            this.level().playSound(null, this.blockPosition(),
+                    ProphetSanboySounds.FAILED_TRADE, SoundSource.NEUTRAL, 1.0F, 1.0F);
+        }
+        this.lastTradeUnavailable = unavailable;
     }
 
     @Override

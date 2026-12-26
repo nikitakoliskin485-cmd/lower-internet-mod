@@ -21,6 +21,9 @@ convert_to_mono_ogg "amniam.mp3" "sanboy_amniam.ogg"
 convert_to_mono_ogg "5bf3e466-7ab5-4656-9664-c55454fa986f.ogg" "sanboy_hurt1.ogg"
 convert_to_mono_ogg "sanboy_ambient3.ogg" "sanboy_hurt2.ogg"
 
+# Sound played when a selected trade cannot currently be completed.
+convert_to_mono_ogg "sanboy_cry1.ogg" "sanboy_trade_failed.ogg"
+
 # Sounds played when a player completes a successful trade.
 convert_to_mono_ogg "sanboy_ambient4.ogg" "sanboy_trade1.ogg"
 convert_to_mono_ogg "sanboy_hurt3.ogg" "sanboy_trade2.ogg"

@@ -14,6 +14,7 @@ public final class ProphetSanboySounds {
     public static final SoundEvent HURT = register("entity.prophet_sanboy.hurt");
     public static final SoundEvent DEATH = register("entity.prophet_sanboy.death");
     public static final SoundEvent TRADE = register("entity.prophet_sanboy.trade");
+    public static final SoundEvent FAILED_TRADE = register("entity.prophet_sanboy.trade_failed");
 
     private static SoundEvent register(String path) {
         Identifier id = Identifier.fromNamespaceAndPath(LowerInternetMod.MOD_ID, path);

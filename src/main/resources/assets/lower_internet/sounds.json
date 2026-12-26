@@ -47,5 +47,11 @@
         "weight": 1
       }
     ]
+  },
+  "entity.prophet_sanboy.trade_failed": {
+    "subtitle": "subtitles.lower_internet.entity.prophet_sanboy.trade_failed",
+    "sounds": [
+      "lower_internet:sanboy_trade_failed"
+    ]
   }
 }

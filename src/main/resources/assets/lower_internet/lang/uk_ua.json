@@ -15,5 +15,6 @@
   "subtitles.lower_internet.entity.prophet_sanboy.ambient": "Пророк Санбой вигукує",
   "subtitles.lower_internet.entity.prophet_sanboy.hurt": "Пророк Санбой отримує шкоду",
   "subtitles.lower_internet.entity.prophet_sanboy.death": "Пророк Санбой помирає",
-  "subtitles.lower_internet.entity.prophet_sanboy.trade": "Пророк Санбой радіє успішній торгівлі"
+  "subtitles.lower_internet.entity.prophet_sanboy.trade": "Пророк Санбой радіє успішній торгівлі",
+  "subtitles.lower_internet.entity.prophet_sanboy.trade_failed": "Пророк Санбой: невдалий торг"
 }
