@@ -55,6 +55,12 @@ public final class ProphetSanboyEntity extends AbstractVillager {
     }
 
     @Override
+    public SoundEvent getNotifyTradeSound() {
+        // MerchantMenu plays this only after the player takes a successful trade result.
+        return ProphetSanboySounds.TRADE;
+    }
+
+    @Override
     protected SoundEvent getAmbientSound() {
         // Ambient voice lines are played by the normal mob ambient scheduler.
         // Stay quiet while the trading screen is open.

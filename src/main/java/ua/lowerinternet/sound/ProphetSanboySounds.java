@@ -13,6 +13,7 @@ public final class ProphetSanboySounds {
     public static final SoundEvent AMBIENT = register("entity.prophet_sanboy.ambient");
     public static final SoundEvent HURT = register("entity.prophet_sanboy.hurt");
     public static final SoundEvent DEATH = register("entity.prophet_sanboy.death");
+    public static final SoundEvent TRADE = register("entity.prophet_sanboy.trade");
 
     private static SoundEvent register(String path) {
         Identifier id = Identifier.fromNamespaceAndPath(LowerInternetMod.MOD_ID, path);
