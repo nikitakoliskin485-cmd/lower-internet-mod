@@ -14,10 +14,6 @@ public final class ProphetSanboySounds {
     public static final SoundEvent HURT = register("entity.prophet_sanboy.hurt");
     public static final SoundEvent DEATH = register("entity.prophet_sanboy.death");
 
-    // Two alternating/random hit reactions.
-    public static final SoundEvent HURT_ONE = HURT;
-    public static final SoundEvent HURT_TWO = HURT;
-
     private static SoundEvent register(String path) {
         Identifier id = Identifier.fromNamespaceAndPath(LowerInternetMod.MOD_ID, path);
         return Registry.register(
