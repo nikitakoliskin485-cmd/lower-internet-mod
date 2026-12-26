@@ -3,13 +3,19 @@ package ua.lowerinternet.client;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
 import net.minecraft.client.Minecraft;
+import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.resources.Identifier;
 import ua.lowerinternet.ModItems;
+import ua.lowerinternet.client.model.ModEntityModelLayers;
+import ua.lowerinternet.client.renderer.ProphetSanboyRenderer;
+import ua.lowerinternet.entity.ModEntityTypes;
 
-/** Applies a translucent pink tint only to the local player's view while wearing pink glasses. */
 public final class LowerInternetClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
+        ModEntityModelLayers.registerModelLayers();
+        EntityRenderers.register(ModEntityTypes.PROPHET_SANBOY, ProphetSanboyRenderer::new);
+
         HudElementRegistry.addFirst(
                 Identifier.fromNamespaceAndPath("lower_internet", "pink_lens"),
                 (graphics, deltaTracker) -> {

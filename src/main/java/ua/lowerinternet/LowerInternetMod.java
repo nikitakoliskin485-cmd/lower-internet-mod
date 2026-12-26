@@ -1,9 +1,11 @@
 package ua.lowerinternet;
 
 import net.fabricmc.api.ModInitializer;
-import ua.lowerinternet.item.EquipmentEffects;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import ua.lowerinternet.entity.ModEntityTypes;
+import ua.lowerinternet.entity.ProphetSanboySpawner;
+import ua.lowerinternet.item.EquipmentEffects;
 
 public final class LowerInternetMod implements ModInitializer {
     public static final String MOD_ID = "lower_internet";
@@ -13,6 +15,8 @@ public final class LowerInternetMod implements ModInitializer {
     public void onInitialize() {
         ModItems.initialize();
         EquipmentEffects.initialize();
-        LOGGER.info("Нижній інтернет завантажено! Предмети зареєстровано.");
+        ModEntityTypes.initialize();
+        ProphetSanboySpawner.initialize();
+        LOGGER.info("Нижній інтернет завантажено! Предмети та Пророка Санбоя зареєстровано.");
     }
 }
