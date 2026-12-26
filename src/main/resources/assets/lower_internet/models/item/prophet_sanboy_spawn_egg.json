@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lower_internet:item/prophet_sanboy_spawn_egg"
+  }
+}
