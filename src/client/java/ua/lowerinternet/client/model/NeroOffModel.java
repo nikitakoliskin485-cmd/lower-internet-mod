@@ -104,142 +104,142 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
     private static ModelPart createHead() {
         Map<String, ModelPart> parts0 = new LinkedHashMap<>();
         parts0.put("head_0", createElement(
-                new float[]{-4, 24, -4}, new float[]{4, 32, 4},
-                new float[]{0, 28, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{0, 0, 16, 16}, {16, 0, 32, 16}, {32, 0, 48, 16}, {48, 0, 64, 16}, {64, 0, 80, 16}, {80, 0, 96, 16}}
+                new float[]{-4F, 24F, -4F}, new float[]{4F, 32F, 4F},
+                new float[]{0F, 28F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{0F, 0F, 16F, 16F}, {16F, 0F, 32F, 16F}, {32F, 0F, 48F, 16F}, {48F, 0F, 64F, 16F}, {64F, 0F, 80F, 16F}, {80F, 0F, 96F, 16F}}
         ));
         parts0.put("muzzle_1", createElement(
-                new float[]{-2, 24, -7}, new float[]{2, 27, -4},
-                new float[]{0, 25.5, -5.5}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{96, 0, 104, 6}, {104, 0, 112, 6}, {112, 0, 118, 6}, {118, 0, 124, 6}, {124, 0, 132, 6}, {132, 0, 140, 6}}
+                new float[]{-2F, 24F, -7F}, new float[]{2F, 27F, -4F},
+                new float[]{0F, 25.5F, -5.5F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{96F, 0F, 104F, 6F}, {104F, 0F, 112F, 6F}, {112F, 0F, 118F, 6F}, {118F, 0F, 124F, 6F}, {124F, 0F, 132F, 6F}, {132F, 0F, 140F, 6F}}
         ));
         parts0.put("snout_2", createElement(
-                new float[]{-1.5, 24.5, -9}, new float[]{1.5, 26.5, -7},
-                new float[]{0, 25.5, -8}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{140, 0, 146, 4}, {146, 0, 152, 4}, {152, 0, 156, 4}, {156, 0, 160, 4}, {160, 0, 166, 4}, {166, 0, 172, 4}}
+                new float[]{-1.5F, 24.5F, -9F}, new float[]{1.5F, 26.5F, -7F},
+                new float[]{0F, 25.5F, -8F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{140F, 0F, 146F, 4F}, {146F, 0F, 152F, 4F}, {152F, 0F, 156F, 4F}, {156F, 0F, 160F, 4F}, {160F, 0F, 166F, 4F}, {166F, 0F, 172F, 4F}}
         ));
         parts0.put("nose_3", createElement(
-                new float[]{-1, 25.5, -9.5}, new float[]{1, 27, -8.5},
-                new float[]{0, 26.25, -9}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{172, 0, 176, 3}, {176, 0, 180, 3}, {180, 0, 182, 3}, {182, 0, 184, 3}, {184, 0, 188, 2}, {188, 0, 192, 2}}
+                new float[]{-1F, 25.5F, -9.5F}, new float[]{1F, 27F, -8.5F},
+                new float[]{0F, 26.25F, -9F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{172F, 0F, 176F, 3F}, {176F, 0F, 180F, 3F}, {180F, 0F, 182F, 3F}, {182F, 0F, 184F, 3F}, {184F, 0F, 188F, 2F}, {188F, 0F, 192F, 2F}}
         ));
         parts0.put("ear_4", createElement(
-                new float[]{1, 31.5, -1}, new float[]{5, 36, 1},
-                new float[]{2.5, 32, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, -18},
-                new float[][]{{192, 0, 200, 9}, {200, 0, 208, 9}, {208, 0, 212, 9}, {212, 0, 216, 9}, {216, 0, 224, 4}, {224, 0, 232, 4}}
+                new float[]{1F, 31.5F, -1F}, new float[]{5F, 36F, 1F},
+                new float[]{2.5F, 32F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -18F},
+                new float[][]{{192F, 0F, 200F, 9F}, {200F, 0F, 208F, 9F}, {208F, 0F, 212F, 9F}, {212F, 0F, 216F, 9F}, {216F, 0F, 224F, 4F}, {224F, 0F, 232F, 4F}}
         ));
         parts0.put("ear_mid_5", createElement(
-                new float[]{2, 36, -0.75}, new float[]{4.5, 38, 0.75},
-                new float[]{2.5, 32, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, -18},
-                new float[][]{{232, 0, 237, 4}, {237, 0, 242, 4}, {242, 0, 245, 4}, {245, 0, 248, 4}, {248, 0, 253, 3}, {0, 16, 5, 19}}
+                new float[]{2F, 36F, -0.75F}, new float[]{4.5F, 38F, 0.75F},
+                new float[]{2.5F, 32F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -18F},
+                new float[][]{{232F, 0F, 237F, 4F}, {237F, 0F, 242F, 4F}, {242F, 0F, 245F, 4F}, {245F, 0F, 248F, 4F}, {248F, 0F, 253F, 3F}, {0F, 16F, 5F, 19F}}
         ));
         parts0.put("ear_tip_6", createElement(
-                new float[]{2.75, 38, -0.5}, new float[]{3.75, 39.5, 0.5},
-                new float[]{2.5, 32, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, -18},
-                new float[][]{{5, 16, 7, 19}, {7, 16, 9, 19}, {9, 16, 11, 19}, {11, 16, 13, 19}, {13, 16, 15, 18}, {15, 16, 17, 18}}
+                new float[]{2.75F, 38F, -0.5F}, new float[]{3.75F, 39.5F, 0.5F},
+                new float[]{2.5F, 32F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -18F},
+                new float[][]{{5F, 16F, 7F, 19F}, {7F, 16F, 9F, 19F}, {9F, 16F, 11F, 19F}, {11F, 16F, 13F, 19F}, {13F, 16F, 15F, 18F}, {15F, 16F, 17F, 18F}}
         ));
         parts0.put("cheek_7", createElement(
-                new float[]{3.5, 24.5, -2}, new float[]{6, 26, 0},
-                new float[]{4, 24.5, -1}, new float[]{0, 24, 0},
-                new float[]{0, 0, -25},
-                new float[][]{{17, 16, 22, 19}, {22, 16, 27, 19}, {27, 16, 31, 19}, {31, 16, 35, 19}, {35, 16, 40, 20}, {40, 16, 45, 20}}
+                new float[]{3.5F, 24.5F, -2F}, new float[]{6F, 26F, 0F},
+                new float[]{4F, 24.5F, -1F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -25F},
+                new float[][]{{17F, 16F, 22F, 19F}, {22F, 16F, 27F, 19F}, {27F, 16F, 31F, 19F}, {31F, 16F, 35F, 19F}, {35F, 16F, 40F, 20F}, {40F, 16F, 45F, 20F}}
         ));
         parts0.put("cheek_8", createElement(
-                new float[]{3.5, 26, -2}, new float[]{6, 27.5, 0},
-                new float[]{4, 26, -1}, new float[]{0, 24, 0},
-                new float[]{0, 0, 15},
-                new float[][]{{45, 16, 50, 19}, {50, 16, 55, 19}, {55, 16, 59, 19}, {59, 16, 63, 19}, {63, 16, 68, 20}, {68, 16, 73, 20}}
+                new float[]{3.5F, 26F, -2F}, new float[]{6F, 27.5F, 0F},
+                new float[]{4F, 26F, -1F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 15F},
+                new float[][]{{45F, 16F, 50F, 19F}, {50F, 16F, 55F, 19F}, {55F, 16F, 59F, 19F}, {59F, 16F, 63F, 19F}, {63F, 16F, 68F, 20F}, {68F, 16F, 73F, 20F}}
         ));
         parts0.put("ear_9", createElement(
-                new float[]{-5, 31.5, -1}, new float[]{-1, 36, 1},
-                new float[]{-2.5, 32, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, 18},
-                new float[][]{{73, 16, 81, 25}, {81, 16, 89, 25}, {89, 16, 93, 25}, {93, 16, 97, 25}, {97, 16, 105, 20}, {105, 16, 113, 20}}
+                new float[]{-5F, 31.5F, -1F}, new float[]{-1F, 36F, 1F},
+                new float[]{-2.5F, 32F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 18F},
+                new float[][]{{73F, 16F, 81F, 25F}, {81F, 16F, 89F, 25F}, {89F, 16F, 93F, 25F}, {93F, 16F, 97F, 25F}, {97F, 16F, 105F, 20F}, {105F, 16F, 113F, 20F}}
         ));
         parts0.put("ear_mid_10", createElement(
-                new float[]{-4.5, 36, -0.75}, new float[]{-2, 38, 0.75},
-                new float[]{-2.5, 32, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, 18},
-                new float[][]{{113, 16, 118, 20}, {118, 16, 123, 20}, {123, 16, 126, 20}, {126, 16, 129, 20}, {129, 16, 134, 19}, {134, 16, 139, 19}}
+                new float[]{-4.5F, 36F, -0.75F}, new float[]{-2F, 38F, 0.75F},
+                new float[]{-2.5F, 32F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 18F},
+                new float[][]{{113F, 16F, 118F, 20F}, {118F, 16F, 123F, 20F}, {123F, 16F, 126F, 20F}, {126F, 16F, 129F, 20F}, {129F, 16F, 134F, 19F}, {134F, 16F, 139F, 19F}}
         ));
         parts0.put("ear_tip_11", createElement(
-                new float[]{-3.75, 38, -0.5}, new float[]{-2.75, 39.5, 0.5},
-                new float[]{-2.5, 32, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, 18},
-                new float[][]{{139, 16, 141, 19}, {141, 16, 143, 19}, {143, 16, 145, 19}, {145, 16, 147, 19}, {147, 16, 149, 18}, {149, 16, 151, 18}}
+                new float[]{-3.75F, 38F, -0.5F}, new float[]{-2.75F, 39.5F, 0.5F},
+                new float[]{-2.5F, 32F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 18F},
+                new float[][]{{139F, 16F, 141F, 19F}, {141F, 16F, 143F, 19F}, {143F, 16F, 145F, 19F}, {145F, 16F, 147F, 19F}, {147F, 16F, 149F, 18F}, {149F, 16F, 151F, 18F}}
         ));
         parts0.put("cheek_12", createElement(
-                new float[]{-6, 24.5, -2}, new float[]{-3.5, 26, 0},
-                new float[]{-4, 24.5, -1}, new float[]{0, 24, 0},
-                new float[]{0, 0, 25},
-                new float[][]{{151, 16, 156, 19}, {156, 16, 161, 19}, {161, 16, 165, 19}, {165, 16, 169, 19}, {169, 16, 174, 20}, {174, 16, 179, 20}}
+                new float[]{-6F, 24.5F, -2F}, new float[]{-3.5F, 26F, 0F},
+                new float[]{-4F, 24.5F, -1F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 25F},
+                new float[][]{{151F, 16F, 156F, 19F}, {156F, 16F, 161F, 19F}, {161F, 16F, 165F, 19F}, {165F, 16F, 169F, 19F}, {169F, 16F, 174F, 20F}, {174F, 16F, 179F, 20F}}
         ));
         parts0.put("cheek_13", createElement(
-                new float[]{-6, 26, -2}, new float[]{-3.5, 27.5, 0},
-                new float[]{-4, 26, -1}, new float[]{0, 24, 0},
-                new float[]{0, 0, -15},
-                new float[][]{{179, 16, 184, 19}, {184, 16, 189, 19}, {189, 16, 193, 19}, {193, 16, 197, 19}, {197, 16, 202, 20}, {202, 16, 207, 20}}
+                new float[]{-6F, 26F, -2F}, new float[]{-3.5F, 27.5F, 0F},
+                new float[]{-4F, 26F, -1F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -15F},
+                new float[][]{{179F, 16F, 184F, 19F}, {184F, 16F, 189F, 19F}, {189F, 16F, 193F, 19F}, {193F, 16F, 197F, 19F}, {197F, 16F, 202F, 20F}, {202F, 16F, 207F, 20F}}
         ));
         parts0.put("hair_top_14", createElement(
-                new float[]{-3, 31.5, -4.5}, new float[]{4.5, 33.5, 4.5},
-                new float[]{0.75, 32.5, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{207, 16, 222, 20}, {222, 16, 237, 20}, {237, 16, 255, 20}, {0, 25, 18, 29}, {18, 25, 33, 43}, {33, 25, 48, 43}}
+                new float[]{-3F, 31.5F, -4.5F}, new float[]{4.5F, 33.5F, 4.5F},
+                new float[]{0.75F, 32.5F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{207F, 16F, 222F, 20F}, {222F, 16F, 237F, 20F}, {237F, 16F, 255F, 20F}, {0F, 25F, 18F, 29F}, {18F, 25F, 33F, 43F}, {33F, 25F, 48F, 43F}}
         ));
         parts0.put("hair_back_15", createElement(
-                new float[]{-3, 27, 3.5}, new float[]{4.5, 32, 4.8},
-                new float[]{0.75, 29.5, 4.15}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{48, 25, 63, 35}, {63, 25, 78, 35}, {78, 25, 81, 35}, {81, 25, 84, 35}, {84, 25, 99, 28}, {99, 25, 114, 28}}
+                new float[]{-3F, 27F, 3.5F}, new float[]{4.5F, 32F, 4.8F},
+                new float[]{0.75F, 29.5F, 4.15F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{48F, 25F, 63F, 35F}, {63F, 25F, 78F, 35F}, {78F, 25F, 81F, 35F}, {81F, 25F, 84F, 35F}, {84F, 25F, 99F, 28F}, {99F, 25F, 114F, 28F}}
         ));
         parts0.put("hair_side_16", createElement(
-                new float[]{3.6, 26, -4.3}, new float[]{5, 32, 3},
-                new float[]{4.3, 29, -0.6499999999999999}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{114, 25, 117, 37}, {117, 25, 120, 37}, {120, 25, 135, 37}, {135, 25, 150, 37}, {150, 25, 153, 40}, {153, 25, 156, 40}}
+                new float[]{3.6F, 26F, -4.3F}, new float[]{5F, 32F, 3F},
+                new float[]{4.3F, 29F, -0.6499999999999999F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{114F, 25F, 117F, 37F}, {117F, 25F, 120F, 37F}, {120F, 25F, 135F, 37F}, {135F, 25F, 150F, 37F}, {150F, 25F, 153F, 40F}, {153F, 25F, 156F, 40F}}
         ));
         parts0.put("bang1_17", createElement(
-                new float[]{1.5, 28.5, -5}, new float[]{5, 32.5, -4},
-                new float[]{3, 32, -4.5}, new float[]{0, 24, 0},
-                new float[]{0, 0, -12},
-                new float[][]{{156, 25, 163, 33}, {163, 25, 170, 33}, {170, 25, 172, 33}, {172, 25, 174, 33}, {174, 25, 181, 27}, {181, 25, 188, 27}}
+                new float[]{1.5F, 28.5F, -5F}, new float[]{5F, 32.5F, -4F},
+                new float[]{3F, 32F, -4.5F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -12F},
+                new float[][]{{156F, 25F, 163F, 33F}, {163F, 25F, 170F, 33F}, {170F, 25F, 172F, 33F}, {172F, 25F, 174F, 33F}, {174F, 25F, 181F, 27F}, {181F, 25F, 188F, 27F}}
         ));
         parts0.put("bang2_18", createElement(
-                new float[]{-1, 30, -5.2}, new float[]{2.5, 33, -4.2},
-                new float[]{1, 32, -4.5}, new float[]{0, 24, 0},
-                new float[]{0, 0, -30},
-                new float[][]{{188, 25, 195, 31}, {195, 25, 202, 31}, {202, 25, 204, 31}, {204, 25, 206, 31}, {206, 25, 213, 27}, {213, 25, 220, 27}}
+                new float[]{-1F, 30F, -5.2F}, new float[]{2.5F, 33F, -4.2F},
+                new float[]{1F, 32F, -4.5F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -30F},
+                new float[][]{{188F, 25F, 195F, 31F}, {195F, 25F, 202F, 31F}, {202F, 25F, 204F, 31F}, {204F, 25F, 206F, 31F}, {206F, 25F, 213F, 27F}, {213F, 25F, 220F, 27F}}
         ));
         parts0.put("bang3_19", createElement(
-                new float[]{3.5, 25.5, -4.8}, new float[]{5.2, 29.5, -3.8},
-                new float[]{4, 29, -4}, new float[]{0, 24, 0},
-                new float[]{0, 0, 18},
-                new float[][]{{220, 25, 223, 33}, {223, 25, 226, 33}, {226, 25, 228, 33}, {228, 25, 230, 33}, {230, 25, 233, 27}, {233, 25, 236, 27}}
+                new float[]{3.5F, 25.5F, -4.8F}, new float[]{5.2F, 29.5F, -3.8F},
+                new float[]{4F, 29F, -4F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 18F},
+                new float[][]{{220F, 25F, 223F, 33F}, {223F, 25F, 226F, 33F}, {226F, 25F, 228F, 33F}, {228F, 25F, 230F, 33F}, {230F, 25F, 233F, 27F}, {233F, 25F, 236F, 27F}}
         ));
         parts0.put("lock_20", createElement(
-                new float[]{4.2, 24, -2}, new float[]{5.8, 27.5, 0},
-                new float[]{5, 27, -1}, new float[]{0, 24, 0},
-                new float[]{0, 0, 25},
-                new float[][]{{236, 25, 239, 32}, {239, 25, 242, 32}, {242, 25, 246, 32}, {246, 25, 250, 32}, {250, 25, 253, 29}, {253, 25, 256, 29}}
+                new float[]{4.2F, 24F, -2F}, new float[]{5.8F, 27.5F, 0F},
+                new float[]{5F, 27F, -1F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 25F},
+                new float[][]{{236F, 25F, 239F, 32F}, {239F, 25F, 242F, 32F}, {242F, 25F, 246F, 32F}, {246F, 25F, 250F, 32F}, {250F, 25F, 253F, 29F}, {253F, 25F, 256F, 29F}}
         ));
         parts0.put("tuft1_21", createElement(
-                new float[]{0, 33, -3}, new float[]{3, 35, -1},
-                new float[]{1.5, 33, -2}, new float[]{0, 24, 0},
-                new float[]{0, 0, 30},
-                new float[][]{{0, 43, 6, 47}, {6, 43, 12, 47}, {12, 43, 16, 47}, {16, 43, 20, 47}, {20, 43, 26, 47}, {26, 43, 32, 47}}
+                new float[]{0F, 33F, -3F}, new float[]{3F, 35F, -1F},
+                new float[]{1.5F, 33F, -2F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 30F},
+                new float[][]{{0F, 43F, 6F, 47F}, {6F, 43F, 12F, 47F}, {12F, 43F, 16F, 47F}, {16F, 43F, 20F, 47F}, {20F, 43F, 26F, 47F}, {26F, 43F, 32F, 47F}}
         ));
         parts0.put("tuft2_22", createElement(
-                new float[]{1, 32.5, 1}, new float[]{4.5, 34.5, 3},
-                new float[]{3, 33, 2}, new float[]{0, 24, 0},
-                new float[]{0, 0, -20},
-                new float[][]{{32, 43, 39, 47}, {39, 43, 46, 47}, {46, 43, 50, 47}, {50, 43, 54, 47}, {54, 43, 61, 47}, {61, 43, 68, 47}}
+                new float[]{1F, 32.5F, 1F}, new float[]{4.5F, 34.5F, 3F},
+                new float[]{3F, 33F, 2F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, -20F},
+                new float[][]{{32F, 43F, 39F, 47F}, {39F, 43F, 46F, 47F}, {46F, 43F, 50F, 47F}, {50F, 43F, 54F, 47F}, {54F, 43F, 61F, 47F}, {61F, 43F, 68F, 47F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts0);
         group.setPos(0F, 0F, 0F);
@@ -250,28 +250,28 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
     private static ModelPart createBody() {
         Map<String, ModelPart> parts1 = new LinkedHashMap<>();
         parts1.put("torso_0", createElement(
-                new float[]{-4, 12, -2}, new float[]{4, 24, 2},
-                new float[]{0, 18, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{68, 43, 84, 67}, {84, 43, 100, 67}, {100, 43, 108, 67}, {108, 43, 116, 67}, {116, 43, 132, 51}, {132, 43, 148, 51}}
+                new float[]{-4F, 12F, -2F}, new float[]{4F, 24F, 2F},
+                new float[]{0F, 18F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{68F, 43F, 84F, 67F}, {84F, 43F, 100F, 67F}, {100F, 43F, 108F, 67F}, {108F, 43F, 116F, 67F}, {116F, 43F, 132F, 51F}, {132F, 43F, 148F, 51F}}
         ));
         parts1.put("hood_1", createElement(
-                new float[]{-3.5, 20.5, 2}, new float[]{3.5, 25, 4.5},
-                new float[]{0, 22.75, 3.25}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{148, 43, 162, 52}, {162, 43, 176, 52}, {176, 43, 181, 52}, {181, 43, 186, 52}, {186, 43, 200, 48}, {200, 43, 214, 48}}
+                new float[]{-3.5F, 20.5F, 2F}, new float[]{3.5F, 25F, 4.5F},
+                new float[]{0F, 22.75F, 3.25F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{148F, 43F, 162F, 52F}, {162F, 43F, 176F, 52F}, {176F, 43F, 181F, 52F}, {181F, 43F, 186F, 52F}, {186F, 43F, 200F, 48F}, {200F, 43F, 214F, 48F}}
         ));
         parts1.put("collar_2", createElement(
-                new float[]{-3.5, 23, -2.5}, new float[]{3.5, 24.5, 2.5},
-                new float[]{0, 23.75, 0}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{214, 43, 228, 46}, {228, 43, 242, 46}, {242, 43, 252, 46}, {0, 67, 10, 70}, {10, 67, 24, 77}, {24, 67, 38, 77}}
+                new float[]{-3.5F, 23F, -2.5F}, new float[]{3.5F, 24.5F, 2.5F},
+                new float[]{0F, 23.75F, 0F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{214F, 43F, 228F, 46F}, {228F, 43F, 242F, 46F}, {242F, 43F, 252F, 46F}, {0F, 67F, 10F, 70F}, {10F, 67F, 24F, 77F}, {24F, 67F, 38F, 77F}}
         ));
         parts1.put("zip_pull_3", createElement(
-                new float[]{-0.5, 20.5, -3}, new float[]{0.5, 23.5, -2.4},
-                new float[]{0, 22, -2.7}, new float[]{0, 24, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{38, 67, 40, 73}, {40, 67, 42, 73}, {42, 67, 43, 73}, {43, 67, 44, 73}, {44, 67, 46, 68}, {46, 67, 48, 68}}
+                new float[]{-0.5F, 20.5F, -3F}, new float[]{0.5F, 23.5F, -2.4F},
+                new float[]{0F, 22F, -2.7F}, new float[]{0F, 24F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{38F, 67F, 40F, 73F}, {40F, 67F, 42F, 73F}, {42F, 67F, 43F, 73F}, {43F, 67F, 44F, 73F}, {44F, 67F, 46F, 68F}, {46F, 67F, 48F, 68F}}
         ));
         parts1.put("Tail", createTail());
         ModelPart group = new ModelPart(List.of(), parts1);
@@ -283,22 +283,22 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
     private static ModelPart createRightArm() {
         Map<String, ModelPart> parts3 = new LinkedHashMap<>();
         parts3.put("sleeve_0", createElement(
-                new float[]{4, 15, -2}, new float[]{7.5, 24, 2},
-                new float[]{5.75, 19.5, 0}, new float[]{5, 22, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{48, 67, 55, 85}, {55, 67, 62, 85}, {62, 67, 70, 85}, {70, 67, 78, 85}, {78, 67, 85, 75}, {85, 67, 92, 75}}
+                new float[]{4F, 15F, -2F}, new float[]{7.5F, 24F, 2F},
+                new float[]{5.75F, 19.5F, 0F}, new float[]{5F, 22F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{48F, 67F, 55F, 85F}, {55F, 67F, 62F, 85F}, {62F, 67F, 70F, 85F}, {70F, 67F, 78F, 85F}, {78F, 67F, 85F, 75F}, {85F, 67F, 92F, 75F}}
         ));
         parts3.put("cuff_1", createElement(
-                new float[]{4.2, 14, -1.8}, new float[]{7.3, 15, 1.8},
-                new float[]{5.75, 14.5, 0}, new float[]{5, 22, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{92, 67, 98, 69}, {98, 67, 104, 69}, {104, 67, 111, 69}, {111, 67, 118, 69}, {118, 67, 124, 74}, {124, 67, 130, 74}}
+                new float[]{4.2F, 14F, -1.8F}, new float[]{7.3F, 15F, 1.8F},
+                new float[]{5.75F, 14.5F, 0F}, new float[]{5F, 22F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{92F, 67F, 98F, 69F}, {98F, 67F, 104F, 69F}, {104F, 67F, 111F, 69F}, {111F, 67F, 118F, 69F}, {118F, 67F, 124F, 74F}, {124F, 67F, 130F, 74F}}
         ));
         parts3.put("hand_2", createElement(
-                new float[]{4.3, 11.5, -1.5}, new float[]{7.2, 14, 1.5},
-                new float[]{5.75, 12.75, 0}, new float[]{5, 22, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{130, 67, 136, 72}, {136, 67, 142, 72}, {142, 67, 148, 72}, {148, 67, 154, 72}, {154, 67, 160, 73}, {160, 67, 166, 73}}
+                new float[]{4.3F, 11.5F, -1.5F}, new float[]{7.2F, 14F, 1.5F},
+                new float[]{5.75F, 12.75F, 0F}, new float[]{5F, 22F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{130F, 67F, 136F, 72F}, {136F, 67F, 142F, 72F}, {142F, 67F, 148F, 72F}, {148F, 67F, 154F, 72F}, {154F, 67F, 160F, 73F}, {160F, 67F, 166F, 73F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts3);
         group.setPos(5F, 2F, 0F);
@@ -309,22 +309,22 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
     private static ModelPart createLeftArm() {
         Map<String, ModelPart> parts4 = new LinkedHashMap<>();
         parts4.put("sleeve_0", createElement(
-                new float[]{-7.5, 15, -2}, new float[]{-4, 24, 2},
-                new float[]{-5.75, 19.5, 0}, new float[]{-5, 22, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{166, 67, 173, 85}, {173, 67, 180, 85}, {180, 67, 188, 85}, {188, 67, 196, 85}, {196, 67, 203, 75}, {203, 67, 210, 75}}
+                new float[]{-7.5F, 15F, -2F}, new float[]{-4F, 24F, 2F},
+                new float[]{-5.75F, 19.5F, 0F}, new float[]{-5F, 22F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{166F, 67F, 173F, 85F}, {173F, 67F, 180F, 85F}, {180F, 67F, 188F, 85F}, {188F, 67F, 196F, 85F}, {196F, 67F, 203F, 75F}, {203F, 67F, 210F, 75F}}
         ));
         parts4.put("cuff_1", createElement(
-                new float[]{-7.3, 14, -1.8}, new float[]{-4.2, 15, 1.8},
-                new float[]{-5.75, 14.5, 0}, new float[]{-5, 22, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{210, 67, 216, 69}, {216, 67, 222, 69}, {222, 67, 229, 69}, {229, 67, 236, 69}, {236, 67, 242, 74}, {242, 67, 248, 74}}
+                new float[]{-7.3F, 14F, -1.8F}, new float[]{-4.2F, 15F, 1.8F},
+                new float[]{-5.75F, 14.5F, 0F}, new float[]{-5F, 22F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{210F, 67F, 216F, 69F}, {216F, 67F, 222F, 69F}, {222F, 67F, 229F, 69F}, {229F, 67F, 236F, 69F}, {236F, 67F, 242F, 74F}, {242F, 67F, 248F, 74F}}
         ));
         parts4.put("hand_2", createElement(
-                new float[]{-7.2, 11.5, -1.5}, new float[]{-4.3, 14, 1.5},
-                new float[]{-5.75, 12.75, 0}, new float[]{-5, 22, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{248, 67, 254, 72}, {0, 85, 6, 90}, {6, 85, 12, 90}, {12, 85, 18, 90}, {18, 85, 24, 91}, {24, 85, 30, 91}}
+                new float[]{-7.2F, 11.5F, -1.5F}, new float[]{-4.3F, 14F, 1.5F},
+                new float[]{-5.75F, 12.75F, 0F}, new float[]{-5F, 22F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{248F, 67F, 254F, 72F}, {0F, 85F, 6F, 90F}, {6F, 85F, 12F, 90F}, {12F, 85F, 18F, 90F}, {18F, 85F, 24F, 91F}, {24F, 85F, 30F, 91F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts4);
         group.setPos(-5F, 2F, 0F);
@@ -335,16 +335,16 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
     private static ModelPart createRightLeg() {
         Map<String, ModelPart> parts5 = new LinkedHashMap<>();
         parts5.put("pants_0", createElement(
-                new float[]{0, 2, -2}, new float[]{4, 12, 2},
-                new float[]{2, 7, 0}, new float[]{1.9, 12, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{30, 85, 38, 105}, {38, 85, 46, 105}, {46, 85, 54, 105}, {54, 85, 62, 105}, {62, 85, 70, 93}, {70, 85, 78, 93}}
+                new float[]{0F, 2F, -2F}, new float[]{4F, 12F, 2F},
+                new float[]{2F, 7F, 0F}, new float[]{1.9F, 12F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{30F, 85F, 38F, 105F}, {38F, 85F, 46F, 105F}, {46F, 85F, 54F, 105F}, {54F, 85F, 62F, 105F}, {62F, 85F, 70F, 93F}, {70F, 85F, 78F, 93F}}
         ));
         parts5.put("paw_1", createElement(
-                new float[]{0, 0, -3.5}, new float[]{4, 2, 2},
-                new float[]{2, 1, -0.75}, new float[]{1.9, 12, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{78, 85, 86, 89}, {86, 85, 94, 89}, {94, 85, 105, 89}, {105, 85, 116, 89}, {116, 85, 124, 96}, {124, 85, 132, 96}}
+                new float[]{0F, 0F, -3.5F}, new float[]{4F, 2F, 2F},
+                new float[]{2F, 1F, -0.75F}, new float[]{1.9F, 12F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{78F, 85F, 86F, 89F}, {86F, 85F, 94F, 89F}, {94F, 85F, 105F, 89F}, {105F, 85F, 116F, 89F}, {116F, 85F, 124F, 96F}, {124F, 85F, 132F, 96F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts5);
         group.setPos(1.9F, 12F, 0F);
@@ -355,16 +355,16 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
     private static ModelPart createLeftLeg() {
         Map<String, ModelPart> parts6 = new LinkedHashMap<>();
         parts6.put("pants_0", createElement(
-                new float[]{-4, 2, -2}, new float[]{0, 12, 2},
-                new float[]{-2, 7, 0}, new float[]{-1.9, 12, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{132, 85, 140, 105}, {140, 85, 148, 105}, {148, 85, 156, 105}, {156, 85, 164, 105}, {164, 85, 172, 93}, {172, 85, 180, 93}}
+                new float[]{-4F, 2F, -2F}, new float[]{0F, 12F, 2F},
+                new float[]{-2F, 7F, 0F}, new float[]{-1.9F, 12F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{132F, 85F, 140F, 105F}, {140F, 85F, 148F, 105F}, {148F, 85F, 156F, 105F}, {156F, 85F, 164F, 105F}, {164F, 85F, 172F, 93F}, {172F, 85F, 180F, 93F}}
         ));
         parts6.put("paw_1", createElement(
-                new float[]{-4, 0, -3.5}, new float[]{0, 2, 2},
-                new float[]{-2, 1, -0.75}, new float[]{-1.9, 12, 0},
-                new float[]{0, 0, 0},
-                new float[][]{{180, 85, 188, 89}, {188, 85, 196, 89}, {196, 85, 207, 89}, {207, 85, 218, 89}, {218, 85, 226, 96}, {226, 85, 234, 96}}
+                new float[]{-4F, 0F, -3.5F}, new float[]{0F, 2F, 2F},
+                new float[]{-2F, 1F, -0.75F}, new float[]{-1.9F, 12F, 0F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{180F, 85F, 188F, 89F}, {188F, 85F, 196F, 89F}, {196F, 85F, 207F, 89F}, {207F, 85F, 218F, 89F}, {218F, 85F, 226F, 96F}, {226F, 85F, 234F, 96F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts6);
         group.setPos(-1.9F, 12F, 0F);
@@ -375,46 +375,46 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
     private static ModelPart createTail() {
         Map<String, ModelPart> parts2 = new LinkedHashMap<>();
         parts2.put("tail1_0", createElement(
-                new float[]{-1.5, 11, 2}, new float[]{1.5, 14, 6},
-                new float[]{0, 12.5, 4}, new float[]{0, 13, 2},
-                new float[]{0, 0, 0},
-                new float[][]{{234, 85, 240, 91}, {240, 85, 246, 91}, {246, 85, 254, 91}, {0, 105, 8, 111}, {8, 105, 14, 113}, {14, 105, 20, 113}}
+                new float[]{-1.5F, 11F, 2F}, new float[]{1.5F, 14F, 6F},
+                new float[]{0F, 12.5F, 4F}, new float[]{0F, 13F, 2F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{234F, 85F, 240F, 91F}, {240F, 85F, 246F, 91F}, {246F, 85F, 254F, 91F}, {0F, 105F, 8F, 111F}, {8F, 105F, 14F, 113F}, {14F, 105F, 20F, 113F}}
         ));
         parts2.put("tail2_1", createElement(
-                new float[]{-6, 10, 4}, new float[]{-0.5, 15, 9},
-                new float[]{-3.25, 12.5, 6.5}, new float[]{0, 13, 2},
-                new float[]{0, 0, 0},
-                new float[][]{{20, 105, 31, 115}, {31, 105, 42, 115}, {42, 105, 52, 115}, {52, 105, 62, 115}, {62, 105, 73, 115}, {73, 105, 84, 115}}
+                new float[]{-6F, 10F, 4F}, new float[]{-0.5F, 15F, 9F},
+                new float[]{-3.25F, 12.5F, 6.5F}, new float[]{0F, 13F, 2F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{20F, 105F, 31F, 115F}, {31F, 105F, 42F, 115F}, {42F, 105F, 52F, 115F}, {52F, 105F, 62F, 115F}, {62F, 105F, 73F, 115F}, {73F, 105F, 84F, 115F}}
         ));
         parts2.put("tail3_2", createElement(
-                new float[]{-10.5, 11.5, 4.5}, new float[]{-4, 18, 11},
-                new float[]{-7.25, 14.75, 7.75}, new float[]{0, 13, 2},
-                new float[]{0, 0, 0},
-                new float[][]{{84, 105, 97, 118}, {97, 105, 110, 118}, {110, 105, 123, 118}, {123, 105, 136, 118}, {136, 105, 149, 118}, {149, 105, 162, 118}}
+                new float[]{-10.5F, 11.5F, 4.5F}, new float[]{-4F, 18F, 11F},
+                new float[]{-7.25F, 14.75F, 7.75F}, new float[]{0F, 13F, 2F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{84F, 105F, 97F, 118F}, {97F, 105F, 110F, 118F}, {110F, 105F, 123F, 118F}, {123F, 105F, 136F, 118F}, {136F, 105F, 149F, 118F}, {149F, 105F, 162F, 118F}}
         ));
         parts2.put("tail4_3", createElement(
-                new float[]{-12, 16.5, 5}, new float[]{-6, 22, 10.5},
-                new float[]{-9, 19.25, 7.75}, new float[]{0, 13, 2},
-                new float[]{0, 0, 0},
-                new float[][]{{162, 105, 174, 116}, {174, 105, 186, 116}, {186, 105, 197, 116}, {197, 105, 208, 116}, {208, 105, 220, 116}, {220, 105, 232, 116}}
+                new float[]{-12F, 16.5F, 5F}, new float[]{-6F, 22F, 10.5F},
+                new float[]{-9F, 19.25F, 7.75F}, new float[]{0F, 13F, 2F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{162F, 105F, 174F, 116F}, {174F, 105F, 186F, 116F}, {186F, 105F, 197F, 116F}, {197F, 105F, 208F, 116F}, {208F, 105F, 220F, 116F}, {220F, 105F, 232F, 116F}}
         ));
         parts2.put("tail5_4", createElement(
-                new float[]{-11, 21, 5.5}, new float[]{-6.5, 25, 9.5},
-                new float[]{-8.75, 23, 7.5}, new float[]{0, 13, 2},
-                new float[]{0, 0, 0},
-                new float[][]{{232, 105, 241, 113}, {241, 105, 250, 113}, {0, 118, 8, 126}, {8, 118, 16, 126}, {16, 118, 25, 126}, {25, 118, 34, 126}}
+                new float[]{-11F, 21F, 5.5F}, new float[]{-6.5F, 25F, 9.5F},
+                new float[]{-8.75F, 23F, 7.5F}, new float[]{0F, 13F, 2F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{232F, 105F, 241F, 113F}, {241F, 105F, 250F, 113F}, {0F, 118F, 8F, 126F}, {8F, 118F, 16F, 126F}, {16F, 118F, 25F, 126F}, {25F, 118F, 34F, 126F}}
         ));
         parts2.put("tail6_5", createElement(
-                new float[]{-12.5, 24, 6}, new float[]{-9, 26.5, 8.5},
-                new float[]{-10.75, 25.25, 7.25}, new float[]{0, 13, 2},
-                new float[]{0, 0, 0},
-                new float[][]{{34, 118, 41, 123}, {41, 118, 48, 123}, {48, 118, 53, 123}, {53, 118, 58, 123}, {58, 118, 65, 123}, {65, 118, 72, 123}}
+                new float[]{-12.5F, 24F, 6F}, new float[]{-9F, 26.5F, 8.5F},
+                new float[]{-10.75F, 25.25F, 7.25F}, new float[]{0F, 13F, 2F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{34F, 118F, 41F, 123F}, {41F, 118F, 48F, 123F}, {48F, 118F, 53F, 123F}, {53F, 118F, 58F, 123F}, {58F, 118F, 65F, 123F}, {65F, 118F, 72F, 123F}}
         ));
         parts2.put("tail7_6", createElement(
-                new float[]{-14, 25.5, 6.5}, new float[]{-12, 27, 8},
-                new float[]{-13, 26.25, 7.25}, new float[]{0, 13, 2},
-                new float[]{0, 0, 0},
-                new float[][]{{72, 118, 76, 121}, {76, 118, 80, 121}, {80, 118, 83, 121}, {83, 118, 86, 121}, {86, 118, 90, 121}, {90, 118, 94, 121}}
+                new float[]{-14F, 25.5F, 6.5F}, new float[]{-12F, 27F, 8F},
+                new float[]{-13F, 26.25F, 7.25F}, new float[]{0F, 13F, 2F},
+                new float[]{0F, 0F, 0F},
+                new float[][]{{72F, 118F, 76F, 121F}, {76F, 118F, 80F, 121F}, {80F, 118F, 83F, 121F}, {83F, 118F, 86F, 121F}, {86F, 118F, 90F, 121F}, {90F, 118F, 94F, 121F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts2);
         group.setPos(0F, 11F, 2F);
