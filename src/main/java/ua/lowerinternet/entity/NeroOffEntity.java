@@ -1,5 +1,11 @@
 package ua.lowerinternet.entity;
 
+import com.geckolib.animatable.GeoEntity;
+import com.geckolib.animatable.instance.AnimatableInstanceCache;
+import com.geckolib.animation.AnimationController;
+import com.geckolib.animation.RawAnimation;
+import com.geckolib.animatable.manager.AnimatableManager;
+import com.geckolib.util.GeckoLibUtil;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.PathfinderMob;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
@@ -14,8 +20,12 @@ import net.minecraft.world.entity.ai.goal.RandomStrollGoal;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
 
-/** A peaceful humanoid fox-like mob. It has no target or attack goals. */
-public final class NeroOffEntity extends PathfinderMob {
+/** A peaceful humanoid fox-like mob animated with GeckoLib. */
+public final class NeroOffEntity extends PathfinderMob implements GeoEntity {
+    private static final RawAnimation IDLE = RawAnimation.begin().thenLoop("animation.fox.idle");
+    private static final RawAnimation WALK = RawAnimation.begin().thenLoop("animation.fox.walk");
+    private final AnimatableInstanceCache geoCache = GeckoLibUtil.createInstanceCache(this);
+
     public NeroOffEntity(EntityType<? extends NeroOffEntity> type, Level level) {
         super(type, level);
     }
@@ -48,5 +58,16 @@ public final class NeroOffEntity extends PathfinderMob {
         this.goalSelector.addGoal(1, new RandomStrollGoal(this, 0.8D));
         this.goalSelector.addGoal(2, new LookAtPlayerGoal(this, Player.class, 8.0F));
         this.goalSelector.addGoal(3, new RandomLookAroundGoal(this));
+    }
+
+    @Override
+    public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
+        controllers.add(new AnimationController<>(test ->
+                test.setAndContinue(test.isMoving() ? WALK : IDLE)));
+    }
+
+    @Override
+    public AnimatableInstanceCache getAnimatableInstanceCache() {
+        return this.geoCache;
     }
 }
