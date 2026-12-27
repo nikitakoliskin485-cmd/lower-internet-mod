@@ -79,7 +79,7 @@ public final class NeroOffEntity extends Animal implements GeoEntity {
     }
 
     @Override
-    protected boolean isFood(ItemStack stack) {
+    public boolean isFood(ItemStack stack) {
         return stack.is(ModItems.TOMATO);
     }
 
