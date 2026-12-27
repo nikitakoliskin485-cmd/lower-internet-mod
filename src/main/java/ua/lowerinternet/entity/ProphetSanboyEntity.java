@@ -12,6 +12,7 @@ import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.PathfinderMob;
+import net.minecraft.world.entity.AgeableMob;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
 import net.minecraft.world.entity.ai.goal.FloatGoal;
@@ -104,6 +105,8 @@ public final class ProphetSanboyEntity extends AbstractVillager implements GeoEn
     private static void addDiscTrade(MerchantOffers offers, int tomatoCost, int maxUses, Item disc) {
         offers.add(new MerchantOffer(new ItemCost(ModItems.TOMATO, tomatoCost), new ItemStack(disc), maxUses, 3, 0.05F));
     }
+
+    @Override public AgeableMob getBreedOffspring(ServerLevel level, AgeableMob otherParent) { return null; }
 
     @Override protected void rewardTradeXp(MerchantOffer offer) { }
     @Override public void registerControllers(AnimatableManager.ControllerRegistrar controllers) {
