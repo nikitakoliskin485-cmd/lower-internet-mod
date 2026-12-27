@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "lower_internet:tomato"
+    }
+  ],
+  "result": {
+    "id": "lower_internet:tomato_seeds",
+    "count": 2
+  }
+}

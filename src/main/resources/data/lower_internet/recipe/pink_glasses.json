@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "   ",
+    "GSG",
+    "P P"
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "P": {
+      "item": "minecraft:pink_stained_glass"
+    }
+  },
+  "result": {
+    "id": "lower_internet:pink_glasses",
+    "count": 1
+  }
+}

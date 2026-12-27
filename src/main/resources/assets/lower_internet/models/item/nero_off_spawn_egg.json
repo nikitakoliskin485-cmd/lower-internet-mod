@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lower_internet:item/nero_off_spawn_egg"
+  }
+}
