@@ -18,5 +18,8 @@
   "subtitles.lower_internet.entity.prophet_sanboy.hurt": "Prophet Sanboy is hurt",
   "subtitles.lower_internet.entity.prophet_sanboy.death": "Prophet Sanboy dies",
   "subtitles.lower_internet.entity.prophet_sanboy.trade": "Prophet Sanboy celebrates a successful trade",
-  "subtitles.lower_internet.entity.prophet_sanboy.trade_failed": "Prophet Sanboy: failed trade"
+  "subtitles.lower_internet.entity.prophet_sanboy.trade_failed": "Prophet Sanboy: failed trade",
+  "subtitles.lower_internet.entity.nero_off.ambient": "Nero Off makes a sound",
+  "subtitles.lower_internet.entity.nero_off.hurt": "Nero Off is hurt",
+  "subtitles.lower_internet.entity.nero_off.death": "Nero Off dies"
 }

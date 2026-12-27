@@ -4,6 +4,9 @@ import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.PathfinderMob;
 import net.minecraft.world.entity.ai.attributes.AttributeSupplier;
 import net.minecraft.world.entity.ai.attributes.Attributes;
+import net.minecraft.world.damagesource.DamageSource;
+import net.minecraft.sounds.SoundEvent;
+import ua.lowerinternet.sound.NeroOffSounds;
 import net.minecraft.world.entity.ai.goal.FloatGoal;
 import net.minecraft.world.entity.ai.goal.LookAtPlayerGoal;
 import net.minecraft.world.entity.ai.goal.RandomLookAroundGoal;
@@ -22,6 +25,21 @@ public final class NeroOffEntity extends PathfinderMob {
                 .add(Attributes.MAX_HEALTH, 20.0D)
                 .add(Attributes.MOVEMENT_SPEED, 0.22D)
                 .add(Attributes.FOLLOW_RANGE, 16.0D);
+    }
+
+    @Override
+    protected SoundEvent getAmbientSound() {
+        return NeroOffSounds.AMBIENT;
+    }
+
+    @Override
+    protected SoundEvent getHurtSound(DamageSource source) {
+        return NeroOffSounds.HURT;
+    }
+
+    @Override
+    protected SoundEvent getDeathSound() {
+        return NeroOffSounds.DEATH;
     }
 
     @Override

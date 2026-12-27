@@ -18,5 +18,8 @@
   "subtitles.lower_internet.entity.prophet_sanboy.hurt": "Пророк Санбой отримує шкоду",
   "subtitles.lower_internet.entity.prophet_sanboy.death": "Пророк Санбой помирає",
   "subtitles.lower_internet.entity.prophet_sanboy.trade": "Пророк Санбой радіє успішній торгівлі",
-  "subtitles.lower_internet.entity.prophet_sanboy.trade_failed": "Пророк Санбой: невдалий торг"
+  "subtitles.lower_internet.entity.prophet_sanboy.trade_failed": "Пророк Санбой: невдалий торг",
+  "subtitles.lower_internet.entity.nero_off.ambient": "Неро Оф видає звук",
+  "subtitles.lower_internet.entity.nero_off.hurt": "Неро Оф отримує шкоду",
+  "subtitles.lower_internet.entity.nero_off.death": "Неро Оф помирає"
 }

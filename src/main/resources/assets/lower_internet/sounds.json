@@ -53,5 +53,23 @@
     "sounds": [
       "lower_internet:sanboy_trade_failed"
     ]
+  },
+  "entity.nero_off.ambient": {
+    "subtitle": "subtitles.lower_internet.entity.nero_off.ambient",
+    "sounds": [
+      "lower_internet:nero_off_phrase"
+    ]
+  },
+  "entity.nero_off.hurt": {
+    "subtitle": "subtitles.lower_internet.entity.nero_off.hurt",
+    "sounds": [
+      "lower_internet:nero_off_phrase"
+    ]
+  },
+  "entity.nero_off.death": {
+    "subtitle": "subtitles.lower_internet.entity.nero_off.death",
+    "sounds": [
+      "lower_internet:nero_off_phrase"
+    ]
   }
 }
