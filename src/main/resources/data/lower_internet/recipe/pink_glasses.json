@@ -1,20 +1,15 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "equipment",
   "pattern": [
     "   ",
     "GSG",
     "P P"
   ],
   "key": {
-    "G": {
-      "item": "minecraft:gold_ingot"
-    },
-    "S": {
-      "item": "minecraft:stick"
-    },
-    "P": {
-      "item": "minecraft:pink_stained_glass"
-    }
+    "G": "minecraft:gold_ingot",
+    "S": "minecraft:stick",
+    "P": "minecraft:pink_stained_glass"
   },
   "result": {
     "id": "lower_internet:pink_glasses",

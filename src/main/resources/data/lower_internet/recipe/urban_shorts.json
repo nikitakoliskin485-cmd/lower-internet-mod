@@ -1,17 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "equipment",
   "pattern": [
     "L L",
     "L L",
     " B "
   ],
   "key": {
-    "L": {
-      "item": "minecraft:leather"
-    },
-    "B": {
-      "item": "minecraft:brown_dye"
-    }
+    "L": "minecraft:leather",
+    "B": "minecraft:brown_dye"
   },
   "result": {
     "id": "lower_internet:urban_shorts",

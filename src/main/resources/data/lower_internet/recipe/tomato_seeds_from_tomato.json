@@ -1,9 +1,8 @@
 {
   "type": "minecraft:crafting_shapeless",
+  "category": "misc",
   "ingredients": [
-    {
-      "item": "lower_internet:tomato"
-    }
+    "lower_internet:tomato"
   ],
   "result": {
     "id": "lower_internet:tomato_seeds",

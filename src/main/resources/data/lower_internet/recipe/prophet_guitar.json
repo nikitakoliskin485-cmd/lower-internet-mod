@@ -1,17 +1,14 @@
 {
   "type": "minecraft:crafting_shaped",
+  "category": "equipment",
   "pattern": [
     " WW",
     "WSW",
     "S  "
   ],
   "key": {
-    "W": {
-      "item": "minecraft:oak_planks"
-    },
-    "S": {
-      "item": "minecraft:stick"
-    }
+    "W": "minecraft:oak_planks",
+    "S": "minecraft:stick"
   },
   "result": {
     "id": "lower_internet:prophet_guitar",
