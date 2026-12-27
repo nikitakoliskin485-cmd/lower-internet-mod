@@ -66,11 +66,11 @@ public final class ProphetSanboyEntity extends AbstractVillager implements GeoEn
         this.lastTradeUnavailable = unavailable;
     }
 
-    @Override protected SoundEvent getHurtSound(DamageSource source) { return ProphetSanboySounds.HURT; }
+    @Override protected SoundEvent getHurtSound(DamageSource source) { return null; }
     @Override protected SoundEvent getDeathSound() { return ProphetSanboySounds.DEATH; }
     @Override public SoundEvent getNotifyTradeSound() { return ProphetSanboySounds.TRADE; }
-    @Override protected SoundEvent getAmbientSound() { return this.isTrading() ? null : ProphetSanboySounds.AMBIENT; }
-    @Override public int getAmbientSoundInterval() { return 260 + this.getRandom().nextInt(220); }
+    @Override protected SoundEvent getAmbientSound() { return null; }
+    @Override public int getAmbientSoundInterval() { return Integer.MAX_VALUE; }
 
     @Override protected void registerGoals() {
         this.goalSelector.addGoal(0, new FloatGoal(this));
