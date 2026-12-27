@@ -69,6 +69,8 @@ public final class ProphetSanboyEntity extends AbstractVillager implements GeoEn
     @Override protected SoundEvent getHurtSound(DamageSource source) { return ProphetSanboySounds.HURT; }
     @Override protected SoundEvent getDeathSound() { return ProphetSanboySounds.DEATH; }
     @Override public SoundEvent getNotifyTradeSound() { return ProphetSanboySounds.TRADE; }
+    // Suppress vanilla villager yes/no sounds when the player selects a trade.
+    @Override protected SoundEvent getTradeUpdatedSound(boolean validTrade) { return null; }
     @Override protected SoundEvent getAmbientSound() { return this.isTrading() ? null : ProphetSanboySounds.AMBIENT; }
     @Override public int getAmbientSoundInterval() { return 260 + this.getRandom().nextInt(220); }
 
