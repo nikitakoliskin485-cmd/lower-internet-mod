@@ -1,18 +1,28 @@
 package ua.lowerinternet.client.model;
 
+import com.geckolib.constant.DataTickets;
+import com.geckolib.constant.dataticket.DataTicket;
 import com.geckolib.model.GeoModel;
 import com.geckolib.renderer.base.GeoRenderState;
 import net.minecraft.resources.Identifier;
 import ua.lowerinternet.LowerInternetMod;
 import ua.lowerinternet.entity.NeroOffEntity;
 
-/** References the user's original Blockbench geometry and animation JSON files. */
+/** Uses the adult and baby models supplied for Nero Off. */
 public final class NeroOffGeoModel extends GeoModel<NeroOffEntity> {
-    private static final Identifier MODEL = Identifier.fromNamespaceAndPath(
+    public static final DataTicket<Boolean> IS_BABY = DataTickets.create("lower_internet_nero_off_is_baby", Boolean.class);
+
+    private static final Identifier ADULT_MODEL = Identifier.fromNamespaceAndPath(
             LowerInternetMod.MOD_ID, "entity/fox"
     );
-    private static final Identifier TEXTURE = Identifier.fromNamespaceAndPath(
+    private static final Identifier BABY_MODEL = Identifier.fromNamespaceAndPath(
+            LowerInternetMod.MOD_ID, "entity/fox_baby"
+    );
+    private static final Identifier ADULT_TEXTURE = Identifier.fromNamespaceAndPath(
             LowerInternetMod.MOD_ID, "textures/entity/fox_texture.png"
+    );
+    private static final Identifier BABY_TEXTURE = Identifier.fromNamespaceAndPath(
+            LowerInternetMod.MOD_ID, "textures/entity/fox_baby_texture.png"
     );
     private static final Identifier ANIMATIONS = Identifier.fromNamespaceAndPath(
             LowerInternetMod.MOD_ID, "entity/fox"
@@ -20,12 +30,12 @@ public final class NeroOffGeoModel extends GeoModel<NeroOffEntity> {
 
     @Override
     public Identifier getModelResource(GeoRenderState renderState) {
-        return MODEL;
+        return Boolean.TRUE.equals(renderState.getGeckolibData(IS_BABY)) ? BABY_MODEL : ADULT_MODEL;
     }
 
     @Override
     public Identifier getTextureResource(GeoRenderState renderState) {
-        return TEXTURE;
+        return Boolean.TRUE.equals(renderState.getGeckolibData(IS_BABY)) ? BABY_TEXTURE : ADULT_TEXTURE;
     }
 
     @Override
