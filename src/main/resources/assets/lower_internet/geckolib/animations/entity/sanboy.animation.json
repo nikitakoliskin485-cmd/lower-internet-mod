@@ -1,0 +1,73 @@
+{
+ "format_version": "1.8.0",
+ "animations": {
+  "animation.sanboy.idle": {
+   "loop": true,
+   "animation_length": 3,
+   "bones": {
+    "body": {
+     "scale": [
+      1,
+      "1+math.sin(query.anim_time*120)*0.015",
+      1
+     ]
+    },
+    "right_arm": {
+     "rotation": [
+      0,
+      0,
+      "2+math.sin(query.anim_time*120)*2"
+     ]
+    },
+    "left_arm": {
+     "rotation": [
+      0,
+      0,
+      "-2-math.sin(query.anim_time*120)*2"
+     ]
+    }
+   }
+  },
+  "animation.sanboy.walk": {
+   "loop": true,
+   "animation_length": 1.5,
+   "bones": {
+    "right_leg": {
+     "rotation": [
+      "math.cos(query.anim_time*240)*28",
+      0,
+      0
+     ]
+    },
+    "left_leg": {
+     "rotation": [
+      "-math.cos(query.anim_time*240)*28",
+      0,
+      0
+     ]
+    },
+    "right_arm": {
+     "rotation": [
+      "-math.cos(query.anim_time*240)*18",
+      0,
+      0
+     ]
+    },
+    "left_arm": {
+     "rotation": [
+      "math.cos(query.anim_time*240)*22",
+      0,
+      0
+     ]
+    },
+    "body": {
+     "rotation": [
+      3,
+      0,
+      "math.sin(query.anim_time*240)*3"
+     ]
+    }
+   }
+  }
+ }
+}
