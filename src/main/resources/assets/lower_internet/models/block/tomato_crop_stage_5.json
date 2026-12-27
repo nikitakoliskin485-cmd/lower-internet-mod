@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:block/crop",
-  "textures": {
-    "crop": "lower_internet:block/tomato_crop_stage_5"
-  }
-}
