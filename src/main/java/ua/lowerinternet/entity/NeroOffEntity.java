@@ -67,7 +67,7 @@ public final class NeroOffEntity extends PathfinderMob implements GeoEntity {
     @Override
     protected void dropCustomDeathLoot(ServerLevel level, DamageSource source, boolean recentlyHit) {
         super.dropCustomDeathLoot(level, source, recentlyHit);
-        this.spawnAtLocation(level, Items.ENDER_ROD);
+        this.spawnAtLocation(level, Items.END_ROD);
         this.spawnAtLocation(level, Items.PORKCHOP);
     }
 
