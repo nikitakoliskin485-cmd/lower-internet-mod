@@ -242,7 +242,7 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
                 new float[][]{{32F, 43F, 39F, 47F}, {39F, 43F, 46F, 47F}, {46F, 43F, 50F, 47F}, {50F, 43F, 54F, 47F}, {54F, 43F, 61F, 47F}, {61F, 43F, 68F, 47F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts0);
-        group.setPos(0F, 0F, 0F);
+        group.setPos(0F, -24F, 0F);
         group.setRotation(0.00000000F, 0.00000000F, 0.00000000F);
         return group;
     }
@@ -275,7 +275,7 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
         ));
         parts1.put("Tail", createTail());
         ModelPart group = new ModelPart(List.of(), parts1);
-        group.setPos(0F, 0F, 0F);
+        group.setPos(0F, -24F, 0F);
         group.setRotation(0.00000000F, 0.00000000F, 0.00000000F);
         return group;
     }
@@ -301,7 +301,7 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
                 new float[][]{{130F, 67F, 136F, 72F}, {136F, 67F, 142F, 72F}, {142F, 67F, 148F, 72F}, {148F, 67F, 154F, 72F}, {154F, 67F, 160F, 73F}, {160F, 67F, 166F, 73F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts3);
-        group.setPos(5F, 2F, 0F);
+        group.setPos(5F, -22F, 0F);
         group.setRotation(0.00000000F, 0.00000000F, 0.00000000F);
         return group;
     }
@@ -327,7 +327,7 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
                 new float[][]{{248F, 67F, 254F, 72F}, {0F, 85F, 6F, 90F}, {6F, 85F, 12F, 90F}, {12F, 85F, 18F, 90F}, {18F, 85F, 24F, 91F}, {24F, 85F, 30F, 91F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts4);
-        group.setPos(-5F, 2F, 0F);
+        group.setPos(-5F, -22F, 0F);
         group.setRotation(0.00000000F, 0.00000000F, 0.00000000F);
         return group;
     }
@@ -347,7 +347,7 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
                 new float[][]{{78F, 85F, 86F, 89F}, {86F, 85F, 94F, 89F}, {94F, 85F, 105F, 89F}, {105F, 85F, 116F, 89F}, {116F, 85F, 124F, 96F}, {124F, 85F, 132F, 96F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts5);
-        group.setPos(1.9F, 12F, 0F);
+        group.setPos(1.9F, -12F, 0F);
         group.setRotation(0.00000000F, 0.00000000F, 0.00000000F);
         return group;
     }
@@ -367,7 +367,7 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
                 new float[][]{{180F, 85F, 188F, 89F}, {188F, 85F, 196F, 89F}, {196F, 85F, 207F, 89F}, {207F, 85F, 218F, 89F}, {218F, 85F, 226F, 96F}, {226F, 85F, 234F, 96F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts6);
-        group.setPos(-1.9F, 12F, 0F);
+        group.setPos(-1.9F, -12F, 0F);
         group.setRotation(0.00000000F, 0.00000000F, 0.00000000F);
         return group;
     }
@@ -417,7 +417,7 @@ public final class NeroOffModel extends EntityModel<NeroOffRenderState> {
                 new float[][]{{72F, 118F, 76F, 121F}, {76F, 118F, 80F, 121F}, {80F, 118F, 83F, 121F}, {83F, 118F, 86F, 121F}, {86F, 118F, 90F, 121F}, {90F, 118F, 94F, 121F}}
         ));
         ModelPart group = new ModelPart(List.of(), parts2);
-        group.setPos(0F, 11F, 2F);
+        group.setPos(0F, -13F, 2F);
         group.setRotation(0.00000000F, 0.00000000F, 0.00000000F);
         return group;
     }
