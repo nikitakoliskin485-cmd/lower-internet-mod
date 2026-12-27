@@ -41,5 +41,31 @@
     "sounds": [
       "lower_internet:nero_off_phrase"
     ]
+  },
+  "entity.prophet_sanboy.ambient": {
+    "subtitle": "subtitles.lower_internet.entity.prophet_sanboy.ambient",
+    "sounds": [
+      {
+        "name": "lower_internet:sanboy_ambient1",
+        "weight": 3
+      },
+      {
+        "name": "lower_internet:sanboy_ambient2",
+        "weight": 3
+      }
+    ]
+  },
+  "entity.prophet_sanboy.hurt": {
+    "subtitle": "subtitles.lower_internet.entity.prophet_sanboy.hurt",
+    "sounds": [
+      {
+        "name": "lower_internet:sanboy_hurt1",
+        "weight": 1
+      },
+      {
+        "name": "lower_internet:sanboy_hurt2",
+        "weight": 1
+      }
+    ]
   }
 }
