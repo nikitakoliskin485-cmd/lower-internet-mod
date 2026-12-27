@@ -22,6 +22,14 @@ public final class ModEntityTypes {
                     .clientTrackingRange(10)
     );
 
+    public static final EntityType<NeroOffEntity> NERO_OFF = register(
+            "nero_off",
+            EntityType.Builder.<NeroOffEntity>of(NeroOffEntity::new, MobCategory.CREATURE)
+                    .sized(1.3F, 1.8F)
+                    .eyeHeight(1.55F)
+                    .clientTrackingRange(8)
+    );
+
     private static <T extends Entity> EntityType<T> register(String name, EntityType.Builder<T> builder) {
         ResourceKey<EntityType<?>> key = ResourceKey.create(
                 Registries.ENTITY_TYPE,
@@ -32,6 +40,7 @@ public final class ModEntityTypes {
 
     public static void initialize() {
         FabricDefaultAttributeRegistry.register(PROPHET_SANBOY, ProphetSanboyEntity.createAttributes());
-        LowerInternetMod.LOGGER.info("Registered Prophet Sanboy entity.");
+        FabricDefaultAttributeRegistry.register(NERO_OFF, NeroOffEntity.createAttributes());
+        LowerInternetMod.LOGGER.info("Registered Prophet Sanboy and Nero Off entities.");
     }
 }

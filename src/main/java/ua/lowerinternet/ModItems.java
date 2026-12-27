@@ -13,7 +13,6 @@ import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.EquipmentSlot;
 import net.minecraft.world.item.BundleItem;
 import net.minecraft.world.item.SpawnEggItem;
-import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.BundleContents;
 import net.minecraft.world.item.equipment.Equippable;
@@ -92,6 +91,7 @@ public final class ModItems {
     public static final Item BLUE_WIG = register("blue_wig", BlueWigItem::new, new Item.Properties().stacksTo(1).component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD).build()));
     public static final Item HOLSTER_BAG = register("holster_bag", BundleItem::new, new Item.Properties().stacksTo(1).component(DataComponents.BUNDLE_CONTENTS, BundleContents.EMPTY));
     public static final Item PROPHET_SANBOY_SPAWN_EGG = register("prophet_sanboy_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(ua.lowerinternet.entity.ModEntityTypes.PROPHET_SANBOY));
+    public static final Item NERO_OFF_SPAWN_EGG = register("nero_off_spawn_egg", SpawnEggItem::new, new Item.Properties().spawnEgg(ua.lowerinternet.entity.ModEntityTypes.NERO_OFF));
 
     public static void initialize() {
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.INGREDIENTS).register(entries -> {
@@ -116,6 +116,7 @@ public final class ModItems {
 
         CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.SPAWN_EGGS).register(entries -> {
             entries.accept(PROPHET_SANBOY_SPAWN_EGG);
+            entries.accept(NERO_OFF_SPAWN_EGG);
         });
     }
 

@@ -7,6 +7,7 @@ import net.minecraft.client.renderer.entity.EntityRenderers;
 import net.minecraft.resources.Identifier;
 import ua.lowerinternet.ModItems;
 import ua.lowerinternet.client.model.ModEntityModelLayers;
+import ua.lowerinternet.client.renderer.NeroOffRenderer;
 import ua.lowerinternet.client.renderer.ProphetSanboyRenderer;
 import ua.lowerinternet.entity.ModEntityTypes;
 
@@ -15,6 +16,7 @@ public final class LowerInternetClient implements ClientModInitializer {
     public void onInitializeClient() {
         ModEntityModelLayers.registerModelLayers();
         EntityRenderers.register(ModEntityTypes.PROPHET_SANBOY, ProphetSanboyRenderer::new);
+        EntityRenderers.register(ModEntityTypes.NERO_OFF, NeroOffRenderer::new);
 
         HudElementRegistry.addFirst(
                 Identifier.fromNamespaceAndPath("lower_internet", "pink_lens"),
